@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="PoE2 Sales">
+<meta name="theme-color" content="#0c0a08">
+<title>PoE2 Sales - NOTIINATE</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230c0a08'/%3E%3Cpath d='M32 8l18 24-18 24-18-24z' fill='none' stroke='%23c8a35a' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23c8a35a'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230c0a08'/%3E%3Cpath d='M32 8l18 24-18 24-18-24z' fill='none' stroke='%23c8a35a' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23c8a35a'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0a08; --panel:#16120e; --panel2:#1d1812; --line:#3a2f22;
+    --gold:#c8a35a; --gold2:#e9cf94; --text:#e8e0d2; --dim:#9a8e7c;
+    --unique:#af6025; --rare:#ffff77; --magic:#8888ff; --normal:#c8c8c8;
+    --currency:#aa9e82; --gem:#1ba29b; --good:#7fc46a; --warn:#e0a040; --bad:#d65a4a;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--text);
+    font-family:Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+  body{background:radial-gradient(ellipse at top,#241c12 0%,var(--bg) 60%) fixed;min-height:100vh;
+    padding:env(safe-area-inset-top) 0 calc(24px + env(safe-area-inset-bottom))}
+  .wrap{max-width:640px;margin:0 auto;padding:16px}
+  header{text-align:center;padding:12px 0 6px}
+  .crest{width:38px;height:38px;margin:0 auto 6px;display:block}
+  h1{font-family:Cinzel,serif;font-weight:700;letter-spacing:.12em;margin:0;font-size:22px;
+    color:var(--gold2);text-shadow:0 0 18px rgba(200,163,90,.35)}
+  .sub{color:var(--dim);font-size:13px;margin-top:4px}
+  .divider{height:1px;margin:14px 0;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.6}
+  .status{display:flex;justify-content:center;align-items:center;gap:8px;font-size:13px;color:var(--dim)}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--good);box-shadow:0 0 8px var(--good)}
+  .dot.warn{background:var(--warn);box-shadow:0 0 8px var(--warn)}
+  .dot.bad{background:var(--bad);box-shadow:0 0 8px var(--bad)}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 8px;text-align:center}
+  .stat b{display:block;font-family:Cinzel,serif;font-size:22px;color:var(--gold2)}
+  .stat span{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
+  .earn{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:14px}
+  .earn h3{margin:0 0 8px;font-family:Cinzel,serif;font-size:13px;letter-spacing:.1em;color:var(--gold)}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chip{background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:5px 10px;font-size:13px}
+  .chip b{color:var(--gold2)}
+  .notice{border-radius:10px;padding:10px 12px;font-size:13px;margin-bottom:12px;border:1px solid}
+  .notice.warn{background:#2a200f;border-color:#6b4e1c;color:#f0cf8a}
+  .notice.bad{background:#2a1310;border-color:#6b2a20;color:#f2a796}
+  .tabs{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:4px;margin-bottom:12px}
+  .tabs button{flex:1;background:none;border:0;color:var(--dim);font:600 14px Inter,sans-serif;
+    padding:10px;border-radius:7px;cursor:pointer}
+  .tabs button.on{background:linear-gradient(180deg,#3a2c18,#2a2013);color:var(--gold2);box-shadow:inset 0 0 0 1px #5a4526}
+  .item{display:flex;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);
+    border-radius:10px;padding:10px 12px;margin-bottom:8px}
+  .item.sold{opacity:.92}
+  .icon{width:48px;height:48px;flex:none;display:flex;align-items:center;justify-content:center;
+    background:#0a0806;border:1px solid #2b241a;border-radius:8px}
+  .icon img{max-width:44px;max-height:44px}
+  .info{flex:1;min-width:0}
+  .name{font-weight:600;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .base{font-size:12px;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .meta{font-size:11px;color:var(--dim);margin-top:2px}
+  .price{text-align:right;flex:none}
+  .price b{display:block;color:var(--gold2);font-size:15px}
+  .price span{font-size:11px;color:var(--dim)}
+  .tag{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.06em;color:var(--good);
+    border:1px solid #3c5a33;border-radius:4px;padding:1px 5px;margin-top:3px}
+  .r-Unique{color:var(--unique)} .r-Rare{color:var(--rare)} .r-Magic{color:var(--magic)}
+  .r-Normal{color:var(--normal)} .r-Currency{color:var(--currency)} .r-Gem{color:var(--gem)}
+  .empty{text-align:center;color:var(--dim);padding:30px 10px;font-size:14px}
+  .actions{display:flex;gap:8px;margin-top:16px}
+  .btn{flex:1;text-align:center;text-decoration:none;font:600 13px Inter,sans-serif;color:var(--gold2);
+    background:var(--panel);border:1px solid #5a4526;border-radius:10px;padding:12px;cursor:pointer}
+  footer{text-align:center;color:#6b604f;font-size:11px;margin-top:18px;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <svg class="crest" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6l20 26-20 26-20-26z" fill="none" stroke="#c8a35a" stroke-width="3"/><path d="M32 16l12 16-12 16-12-16z" fill="none" stroke="#e9cf94" stroke-width="1.5" opacity=".7"/><circle cx="32" cy="32" r="4" fill="#e9cf94"/></svg>
+    <h1>NOTIINATE</h1>
+    <div class="sub" id="sub">PoE2 Merchant Sales</div>
+  </header>
+  <div class="divider"></div>
+  <div class="status"><span class="dot" id="dot"></span><span id="status">Loading...</span></div>
+
+  <div class="stats">
+    <div class="stat"><b id="sListed">-</b><span>For sale</span></div>
+    <div class="stat"><b id="sToday">-</b><span>Sold today</span></div>
+    <div class="stat"><b id="sTotal">-</b><span>Sold total</span></div>
+  </div>
+
+  <div class="earn"><h3>EARNINGS</h3><div class="chips" id="earn"><span class="chip">No sales yet</span></div></div>
+
+  <div id="notices"></div>
+
+  <div class="tabs">
+    <button id="tSale" class="on" onclick="show('sale')">For Sale</button>
+    <button id="tSold" onclick="show('sold')">Sold</button>
+  </div>
+  <div id="list"></div>
+
+  <div class="actions">
+    <a class="btn" id="tradeBtn" href="#" target="_blank" rel="noopener">Open on trade site</a>
+    <button class="btn" onclick="load(true)">Refresh</button>
+  </div>
+  <footer>Checks your listings about every 15 minutes.<br>"Sold" means it left the trade site, so it could also be an item you took down yourself.</footer>
+</div>
+
+<script>
+let data = null, tab = 'sale';
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function ago(iso){
+  if(!iso) return '';
+  const m = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60000));
+  if(m < 1) return 'just now';
+  if(m < 60) return m + ' min ago';
+  const h = Math.round(m / 60);
+  if(h < 24) return h + (h === 1 ? ' hr ago' : ' hrs ago');
+  const d = Math.round(h / 24);
+  return d + (d === 1 ? ' day ago' : ' days ago');
+}
+
+function itemHTML(it, sold){
+  const r = it.rarity || 'Normal';
+  const icon = it.icon ? `<img src="${esc(it.icon)}" alt="" loading="lazy">` : '';
+  const stack = it.stack > 1 ? ` x${it.stack}` : '';
+  const meta = sold ? `Sold ${ago(it.sold_at)}`
+                    : `Listed ${ago(it.listed_at || it.first_seen)}${it.tab ? ' · ' + esc(it.tab) : ''}`;
+  return `<div class="item${sold ? ' sold' : ''}">
+    <div class="icon">${icon}</div>
+    <div class="info">
+      <div class="name r-${esc(r)}">${esc(it.name)}${stack}</div>
+      ${it.base ? `<div class="base">${esc(it.base)}</div>` : ''}
+      <div class="meta">${meta}${it.ilvl ? ' · iLvl ' + esc(it.ilvl) : ''}</div>
+    </div>
+    <div class="price"><b>${esc(it.price_text)}</b>${sold ? '<span class="tag">SOLD</span>' : ''}</div>
+  </div>`;
+}
+
+function render(){
+  if(!data) return;
+  const listings = Object.values(data.listings || {});
+  const sold = data.sold || [];
+  document.getElementById('sub').textContent = `${data.account || ''} · ${data.league || ''}`;
+
+  const mins = data.last_check ? (Date.now() - new Date(data.last_check)) / 60000 : 1e9;
+  const dot = document.getElementById('dot');
+  dot.className = 'dot' + (data.last_error ? ' bad' : mins > 90 ? ' warn' : '');
+  document.getElementById('status').textContent = data.last_check ? `Updated ${ago(data.last_check)}` : 'Waiting for first check';
+
+  const today = new Date().toDateString();
+  document.getElementById('sListed').textContent = data.total_on_site ?? listings.length;
+  document.getElementById('sToday').textContent = sold.filter(s => new Date(s.sold_at).toDateString() === today).length;
+  document.getElementById('sTotal').textContent = sold.length;
+
+  const totals = {};
+  sold.forEach(s => {
+    if(s.price_amount == null || !s.price_currency) return;
+    const name = s.price_text.replace(/^[\d.]+\s*/, '');
+    totals[name] = (totals[name] || 0) + Number(s.price_amount);
+  });
+  const keys = Object.keys(totals).sort((a, b) => totals[b] - totals[a]);
+  document.getElementById('earn').innerHTML = keys.length
+    ? keys.map(k => `<span class="chip"><b>${+totals[k].toFixed(2)}</b> ${esc(k)}</span>`).join('')
+    : '<span class="chip">No sales yet</span>';
+
+  let n = '';
+  if(data.last_error) n += `<div class="notice bad">Last check failed (${ago(data.last_error_at)}): ${esc(data.last_error)}</div>`;
+  else if(mins > 90 && data.last_check) n += `<div class="notice warn">No update for a while. GitHub's timer may be paused, so check the Actions tab.</div>`;
+  if(data.complete_view === false) n += `<div class="notice warn">You have more than 200 listings, which is more than the trade site lets the tracker see at once. Sale alerts are paused for items it can't see.</div>`;
+  document.getElementById('notices').innerHTML = n;
+
+  const list = document.getElementById('list');
+  if(tab === 'sale'){
+    listings.sort((a, b) => new Date(b.listed_at || b.first_seen) - new Date(a.listed_at || a.first_seen));
+    list.innerHTML = listings.length ? listings.map(i => itemHTML(i, false)).join('')
+      : '<div class="empty">Nothing listed right now. Give Ange something to sell!</div>';
+  } else {
+    list.innerHTML = sold.length ? sold.map(i => itemHTML(i, true)).join('')
+      : '<div class="empty">No sales yet. They\'ll show up here.</div>';
+  }
+  const tb = document.getElementById('tradeBtn');
+  if(data.trade_link){ tb.href = data.trade_link; tb.style.display = ''; } else tb.style.display = 'none';
+}
+
+function show(t){
+  tab = t;
+  document.getElementById('tSale').classList.toggle('on', t === 'sale');
+  document.getElementById('tSold').classList.toggle('on', t === 'sold');
+  render();
+}
+
+async function load(){
+  try{
+    const r = await fetch('data.json?t=' + Date.now(), {cache: 'no-store'});
+    if(!r.ok) throw new Error(r.status);
+    data = await r.json();
+    render();
+  }catch(e){
+    if(!data){
+      document.getElementById('status').textContent = 'Waiting for first check. Run the tracker once in GitHub Actions.';
+      document.getElementById('dot').className = 'dot warn';
+      document.getElementById('list').innerHTML = '<div class="empty">No data yet.</div>';
+    }
+  }
+}
+load();
+setInterval(load, 120000);
+setInterval(render, 30000);
+</script>
+</body>
+</html>
