@@ -304,7 +304,7 @@
  "sold": [],
  "last_check": "2026-12-19T05:30:12+00:00",
  "last_error": "Trade site error 403 for https://www.pathofexile.com/api/trade2/data/leagues: {\n    \"error\": {\n        \"code\": 6,\n        \"message\": \"Forbidden\"\n    }\n}",
- "saved_at": "2026-12-19T10:56:48+00:00",
+ "saved_at": "2026-12-19T11:11:48+00:00",
  "currency": {
   "wisdom": {
    "name": "Scroll of Wisdom",
@@ -2896,5 +2896,5 @@
   }
  },
  "currency_at": "2026-12-19T05:30:12+00:00",
- "last_error_at": "2026-12-19T10:56:48+00:00"
+ "last_error_at": "2026-12-19T11:11:48+00:00"
 }
