@@ -3,6 +3,9 @@ name: PoE2 Sales Tracker
 on:
   schedule:
     - cron: "*/15 * * * *"
+  push:
+    paths:
+      - test-alert.txt
   workflow_dispatch:
     inputs:
       test_alert:
@@ -32,7 +35,7 @@ jobs:
           POE_LEAGUE: ""
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
-          TEST_ALERT: ${{ inputs.test_alert }}
+          TEST_ALERT: ${{ github.event_name == 'push' || inputs.test_alert }}
         run: python check_listings.py
       - name: Save results
         if: always()
