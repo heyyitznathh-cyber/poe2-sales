@@ -16,6 +16,7 @@ Settings come from environment variables (set in the workflow / GitHub secrets):
 """
 import json
 import os
+import subprocess
 import sys
 import time
 import urllib.error
@@ -28,7 +29,7 @@ UA = "NOTIINATE-PoE2-Sales-Tracker/1.0 (personal sales notifier; contact NOTIINA
 DATA_FILE = os.environ.get("DATA_FILE", "data.json")
 FETCH_BATCH = 10          # trade site returns max 10 items per fetch
 PAUSE = 1.5               # seconds between requests, to stay gentle
-SAVE_EVERY_MIN = 60       # save at least hourly even with no changes
+SAVE_EVERY_MIN = 15       # save a heartbeat every 15 min even with no changes
 MAX_SOLD_HISTORY = 300
 
 CURRENCY_NAMES = {
@@ -116,6 +117,30 @@ def alert_log(line):
 
 
 # ---------------------------------------------------------------- trade site
+def load_currency_info(state):
+    """Official currency names + pictures from the trade site, refreshed daily."""
+    if state.get("currency") and minutes_since(state.get("currency_at", "")) < 1440:
+        return
+    try:
+        res = http_json("GET", f"{BASE}/api/trade2/data/static")
+        out = {}
+        for group in res.get("result", []) or []:
+            for e in group.get("entries", []) or []:
+                cid, img = e.get("id"), e.get("image")
+                if not cid or not img:
+                    continue
+                if img.startswith("/"):
+                    img = "https://web.poecdn.com" + img
+                out[cid] = {"name": e.get("text") or cid, "icon": img}
+        if out:
+            state["currency"] = out
+            state["currency_at"] = now_iso()
+            log(f"Loaded {len(out)} currency pictures")
+    except Exception as e:
+        log(f"Couldn't load currency pictures (will retry tomorrow): {e}")
+        state["currency_at"] = now_iso()
+
+
 def pick_league(wanted):
     if wanted:
         return wanted
@@ -247,7 +272,9 @@ def run():
         if minutes_since(state.get("saved_at", "")) >= SAVE_EVERY_MIN:
             state["saved_at"] = now_iso()
             save_state(state)
-        sys.exit(1)
+        return False
+
+    load_currency_info(state)
 
     # Details only for new items (plus a full refresh hourly for price edits)
     full_refresh = minutes_since(state.get("full_refresh_at", "")) >= 60
@@ -321,7 +348,48 @@ def run():
         log(f"Saved: {len(listings)} listed, {len(new_sales)} new sale(s)")
     else:
         log("No changes")
+    return True
+
+
+def commit_and_push():
+    """Save data.json / alert-log.txt to GitHub so the app sees them."""
+    files = [f for f in ("data.json", "alert-log.txt") if os.path.exists(f)]
+    if not files:
+        return
+    subprocess.run(["git", "add", *files], check=False)
+    if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
+        return
+    subprocess.run(["git", "commit", "-q", "-m", "Update listings"], check=False)
+    for _ in range(3):
+        subprocess.run(["git", "pull", "-q", "--rebase"], check=False)
+        if subprocess.run(["git", "push", "-q"]).returncode == 0:
+            return
+        time.sleep(5)
+    log("Couldn't push update, will try again next minute")
+
+
+def watch(minutes):
+    """Check once a minute for `minutes`, saving to GitHub after each check."""
+    end = time.time() + minutes * 60
+    while True:
+        started = time.time()
+        try:
+            run()
+        except Exception as e:
+            log(f"Check crashed: {e}")
+        try:
+            commit_and_push()
+        except Exception as e:
+            log(f"Save crashed: {e}")
+        if time.time() + 60 > end:
+            break
+        time.sleep(max(5, 60 - (time.time() - started)))
 
 
 if __name__ == "__main__":
-    run()
+    loop = int(os.environ.get("LOOP_MINUTES", "0") or 0)
+    if loop > 0 and os.environ.get("TEST_ALERT", "").lower() != "true":
+        watch(loop)
+    else:
+        ok = run()
+        sys.exit(0 if ok is not False else 1)

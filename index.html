@@ -81,6 +81,10 @@ button,input,select{font:inherit;color:inherit}
 .coin.divine .disc{background:radial-gradient(circle at 35% 30%,#fff,#d9dbe6 50%,#7d8093)}
 .coin.exalted .disc{background:radial-gradient(circle at 35% 30%,#fff7da,#d8b45c 55%,#6f5216)}
 .coin.chaos .disc{background:radial-gradient(circle at 35% 30%,#ffe2c9,#c9733c 55%,#6a2f12)}
+.coin .disc.pic{background:radial-gradient(circle at 50% 40%,#3a2a1a,#140d08 70%);border:1px solid #5b402a}
+.coin .disc.pic img{width:30px;height:30px;object-fit:contain}
+.cur-ic{width:18px;height:18px;object-fit:contain;vertical-align:-4px;margin-right:3px}
+.hero .price .cur-ic{width:34px;height:34px;align-self:center;margin:0}
 .coin b{font:400 20px/1 var(--display);color:var(--bone)}
 .coin small{display:block;color:var(--ash);font-size:12px}
 .purse .none{color:var(--dust);font-style:italic;padding:8px 2px}
@@ -91,7 +95,7 @@ h2 small{font:400 14px var(--body);color:var(--ash)}
 
 /* tools */
 .tools{display:flex;gap:8px;margin-bottom:10px}
-.search{flex:1;display:flex;align-items:center;gap:8px;background:var(--leather);border:1px solid var(--seam);border-radius:8px;padding:0 12px}
+.search{flex:1;min-width:0;display:flex;align-items:center;gap:8px;background:var(--leather);border:1px solid var(--seam);border-radius:8px;padding:0 12px}
 .search svg{width:16px;height:16px;flex:none;opacity:.6}
 .search input{flex:1;min-width:0;background:none;border:0;outline:none;padding:11px 0}
 .search input::placeholder{color:var(--dust)}
@@ -203,7 +207,7 @@ nav button{position:relative}
     <h2>Shop worth <small>if everything sold</small></h2>
     <div class="purse" id="worth"></div>
     <a class="install" id="tradeLink" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener">Open your shop on the trade site</a>
-    <p class="foot">Checks your listings about every 15 minutes.<br>An item counts as sold when it leaves the trade site, so one you took down yourself shows here too.</p>
+    <p class="foot">Watches your shop every minute. Sales reach your phone within a minute or two.<br>An item counts as sold when it leaves the trade site, so one you took down yourself shows here too.</p>
   </section>
 </div>
 
@@ -239,6 +243,8 @@ const amtNum = it => it.price_amount == null ? "" : +(+it.price_amount).toFixed(
 const listedAt = it => it.listed_at || it.first_seen;
 const value = it => (RANK[it.price_currency] || 1) * 1e6 + (+it.price_amount || 0);
 
+const curInfo = k => (data && data.currency && data.currency[k]) || null;
+function curIcon(k){ const c = curInfo(k); return c && c.icon ? `<img class="cur-ic" src="${esc(c.icon)}" alt="">` : ""; }
 function icon(it){ return it.icon ? `<img src="${esc(it.icon)}" alt="" loading="lazy">` : `<span class="ph"></span>`; }
 
 function lineHTML(it, sold, i){
@@ -256,7 +262,7 @@ function lineHTML(it, sold, i){
   return `<div class="line"><button class="row" aria-expanded="false" data-i="${i}">
     <span class="ico">${icon(it)}</span>
     <span class="mid"><div class="nm r-${esc(r)}">${esc(it.name)}${stack}</div><div class="sb">${sub}</div></span>
-    <span class="amt"><b>${esc(amtNum(it))}</b><span>${esc(curName(it))}</span></span>
+    <span class="amt"><b>${esc(amtNum(it))}</b><span>${curIcon(it.price_currency)}${esc(curName(it))}</span></span>
   </button><div class="detail"><dl>${rows}</dl>${trade}</div></div>`;
 }
 
@@ -279,7 +285,7 @@ function renderHero(listings, sold){
     h.innerHTML = `${sealSVG()}<div class="kicker">Your latest sale</div>
       <div class="item r-${esc(last.rarity||"Normal")}">${esc(last.name)}</div>
       ${last.base ? `<div class="base">${esc(last.base)}</div>` : ""}
-      <div class="price"><b>${esc(amtNum(last))}</b><span>${esc(curName(last))}</span></div>
+      <div class="price">${curIcon(last.price_currency)}<b>${esc(amtNum(last))}</b><span>${esc(curName(last))}</span></div>
       <div class="when">Sold ${ago(last.sold_at)}${listedAt(last) ? `, ${dur(new Date(last.sold_at)-new Date(listedAt(last)))} after listing` : ""}</div>`;
     if(lastSoldKey && lastSoldKey !== key){ $("seal").classList.add("stamp"); }
     lastSoldKey = key;
@@ -297,8 +303,10 @@ function purseHTML(items, empty){
     const k = s.price_currency; t[k] = t[k] || {n:0, name:curName(s)}; t[k].n += +s.price_amount; });
   const keys = Object.keys(t).sort((a,b) => (RANK[b]||1) - (RANK[a]||1) || t[b].n - t[a].n);
   if(!keys.length) return `<div class="none">${empty}</div>`;
-  return keys.map(k => `<div class="coin ${esc(k)}"><span class="disc">${esc(COIN_LETTER[k] || t[k].name[0] || "?")}</span>
-    <span><b>${+t[k].n.toFixed(2)}</b><small>${esc(t[k].name)}</small></span></div>`).join("");
+  return keys.map(k => { const c = curInfo(k);
+    const disc = c && c.icon ? `<span class="disc pic"><img src="${esc(c.icon)}" alt=""></span>`
+                             : `<span class="disc">${esc(COIN_LETTER[k] || t[k].name[0] || "?")}</span>`;
+    return `<div class="coin ${esc(k)}">${disc}<span><b>${+t[k].n.toFixed(2)}</b><small>${esc(c ? c.name : t[k].name)}</small></span></div>`; }).join("");
 }
 
 function renderShop(listings){
@@ -366,11 +374,11 @@ function render(){
   const listings = Object.values(data.listings || {}), sold = data.sold || [];
   $("who").textContent = data.league || data.account || "NOTIINATE#2510";
   const mins = data.last_check ? (Date.now() - new Date(data.last_check)) / 60000 : 1e9;
-  $("live").className = "live" + (data.last_error ? " err" : mins > 90 ? " stale" : "");
-  $("liveTxt").textContent = data.last_check ? ago(data.last_check).replace(" ago","").replace("just now","Just now") : "Waiting";
+  $("live").className = "live" + (data.last_error ? " err" : mins > 40 ? " stale" : "");
+  $("liveTxt").textContent = data.last_check ? "Checked " + ago(data.last_check) : "Waiting";
   let n = "";
   if(data.last_error) n += `<div class="notice">The last check failed ${ago(data.last_error_at)}: ${esc(data.last_error)}</div>`;
-  else if(mins > 90 && data.last_check) n += `<div class="notice warn">No check for over an hour. GitHub's timer may be running late.</div>`;
+  else if(mins > 40 && data.last_check) n += `<div class="notice warn">No update for ${Math.round(mins)} minutes. GitHub's timer may be running late, and checks will catch up when it starts again.</div>`;
   if(data.complete_view === false) n += `<div class="notice warn">You have over 200 listings, more than the trade site shows at once, so some sales may be missed.</div>`;
   $("notices").innerHTML = n;
 

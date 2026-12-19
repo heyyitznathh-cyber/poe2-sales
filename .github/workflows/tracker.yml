@@ -1,8 +1,11 @@
 name: PoE2 Sales Tracker
 
+# Each run watches the shop once a minute for ~50 minutes.
+# The timer queues a fresh run every 10 minutes, so a new watcher
+# takes over as soon as the last one finishes.
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "*/10 * * * *"
   push:
     paths:
       - test-alert.txt
@@ -17,31 +20,35 @@ permissions:
   contents: write
 
 concurrency:
-  group: tracker
+  # test alerts get their own lane so they never wait behind a watcher
+  group: ${{ (github.event_name == 'push' || inputs.test_alert) && 'tracker-test' || 'tracker' }}
   cancel-in-progress: false
 
 jobs:
   check:
     runs-on: ubuntu-latest
     environment: NTFY_TOPIC
-    timeout-minutes: 10
+    timeout-minutes: 58
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check my listings
+      - name: Set up saving
+        run: |
+          git config user.name "sales-tracker"
+          git config user.email "sales-tracker@users.noreply.github.com"
+      - name: Watch my listings
         env:
           POE_ACCOUNT: "NOTIINATE#2510"
           POE_LEAGUE: ""
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
           TEST_ALERT: ${{ github.event_name == 'push' || inputs.test_alert }}
-        run: python check_listings.py
-      - name: Save results
+          LOOP_MINUTES: "50"
+        run: python -u check_listings.py
+      - name: Final save
         if: always()
         run: |
-          git config user.name "sales-tracker"
-          git config user.email "sales-tracker@users.noreply.github.com"
-          for f in data.json alert-log.txt; do [ -f "$f" ] && git add "$f"; done; true
+          for f in data.json alert-log.txt; do [ -f "$f" ] && git add "$f"; done
           git diff --cached --quiet || (git commit -m "Update listings" && git pull --rebase -q && git push)
