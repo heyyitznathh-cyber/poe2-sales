@@ -1,0 +1,2 @@
+2026-12-19T05:16:16+00:00 RUN | event=push test=true topic_set=False topic_len=0 topic_ok=False
+2026-12-19T05:16:16+00:00 SKIPPED | NTFY_TOPIC secret is empty or not visible to the workflow
