@@ -303,8 +303,8 @@
  },
  "sold": [],
  "last_check": "2026-12-19T05:30:12+00:00",
- "last_error": null,
- "saved_at": "2026-12-19T05:30:12+00:00",
+ "last_error": "Trade site error 403 for https://www.pathofexile.com/api/trade2/data/leagues: {\n    \"error\": {\n        \"code\": 6,\n        \"message\": \"Forbidden\"\n    }\n}",
+ "saved_at": "2026-12-19T10:56:48+00:00",
  "currency": {
   "wisdom": {
    "name": "Scroll of Wisdom",
@@ -2895,5 +2895,6 @@
    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbmRnYW1lTWFwcy9FbmRnYW1lTWFwMTYiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/71ae1577e7/EndgameMap16.png"
   }
  },
- "currency_at": "2026-12-19T05:30:12+00:00"
+ "currency_at": "2026-12-19T05:30:12+00:00",
+ "last_error_at": "2026-12-19T10:56:48+00:00"
 }
