@@ -1,11 +1,9 @@
 name: PoE2 Sales Tracker
 
-# Each run watches the shop once a minute for ~50 minutes.
-# The timer queues a fresh run every 10 minutes, so a new watcher
-# takes over as soon as the last one finishes.
+# One gentle check of the shop every 15 minutes.
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "*/15 * * * *"
   push:
     paths:
       - test-alert.txt
@@ -28,7 +26,7 @@ jobs:
   check:
     runs-on: ubuntu-latest
     environment: NTFY_TOPIC
-    timeout-minutes: 58
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -45,7 +43,7 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
           TEST_ALERT: ${{ github.event_name == 'push' || inputs.test_alert }}
-          LOOP_MINUTES: "50"
+          LOOP_MINUTES: "0"
         run: python -u check_listings.py
       - name: Final save
         if: always()
