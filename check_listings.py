@@ -75,20 +75,22 @@ def send_push(topic, title, message, click=None, tags="moneybag", priority="high
     if not topic:
         log("No NTFY_TOPIC set - skipping phone push")
         return
-    headers = {
-        # HTTP headers must be plain ASCII; the full text goes in the body
-        "Title": title.encode("ascii", "ignore").decode() or "PoE2 Sales Tracker",
-        "Tags": tags,
-        "Priority": priority,
+    # JSON publishing: title and message travel in the body, so nothing gets lost
+    payload = {
+        "topic": topic,
+        "title": title,
+        "message": message,
+        "tags": [t.strip() for t in tags.split(",") if t.strip()],
+        "priority": {"min": 1, "low": 2, "default": 3, "high": 4, "max": 5}.get(priority, 4),
     }
     if click:
-        headers["Click"] = click
+        payload["click"] = click
     req = urllib.request.Request(
-        f"https://ntfy.sh/{urllib.parse.quote(topic)}",
-        data=message.encode("utf-8"), method="POST", headers=headers)
+        "https://ntfy.sh/", data=json.dumps(payload).encode("utf-8"), method="POST",
+        headers={"Content-Type": "application/json", "User-Agent": UA})
     try:
-        urllib.request.urlopen(req, timeout=20).read()
-        log(f"Push sent: {title}")
+        with urllib.request.urlopen(req, timeout=20) as r:
+            log(f"Push sent: {title} (ntfy replied {r.status})")
     except Exception as e:  # a failed push should never break the tracker
         log(f"Push failed: {e}")
 
