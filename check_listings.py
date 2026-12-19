@@ -90,9 +90,28 @@ def send_push(topic, title, message, click=None, tags="moneybag", priority="high
         headers={"Content-Type": "application/json", "User-Agent": UA})
     try:
         with urllib.request.urlopen(req, timeout=20) as r:
+            reply = r.read().decode("utf-8", "replace")[:400]
             log(f"Push sent: {title} (ntfy replied {r.status})")
+            alert_log(f"OK {r.status} | {title} | {reply}")
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")[:400]
+        log(f"Push failed: {e.code} {body}")
+        alert_log(f"FAILED {e.code} | {title} | {body}")
     except Exception as e:  # a failed push should never break the tracker
         log(f"Push failed: {e}")
+        alert_log(f"FAILED | {title} | {e}")
+
+
+def alert_log(line):
+    """Keep the last 20 alert results in alert-log.txt for troubleshooting."""
+    path = "alert-log.txt"
+    try:
+        old = open(path, encoding="utf-8").read().splitlines()
+    except FileNotFoundError:
+        old = []
+    old.append(f"{now_iso()} {line}")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(old[-20:]) + "\n")
 
 
 # ---------------------------------------------------------------- trade site
