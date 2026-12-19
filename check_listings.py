@@ -236,9 +236,6 @@ def run():
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     dash = os.environ.get("DASHBOARD_URL", "").strip() or None
 
-    alert_log(f"RUN | event={os.environ.get('GITHUB_EVENT_NAME')} test={os.environ.get('TEST_ALERT')} "
-              f"topic_set={bool(topic)} topic_len={len(topic)} "
-              f"topic_ok={topic == 'notiinate-poe2-' + topic[-8:] if topic else False}")
     if os.environ.get("TEST_ALERT", "").lower() == "true":
         send_push(topic, "PoE2 Sales Tracker is connected",
                   f"Test alert for {account}. You'll get a push like this when an item sells.",
@@ -246,13 +243,21 @@ def run():
         return
 
     state = load_state()
+    if minutes_since(state.get("paused_until", "")) < 0:
+        log(f"Trade site asked us to back off - paused until {state['paused_until']}")
+        return True
     first_run = "listings" not in state
     listings = state.get("listings", {})
     sold = state.get("sold", [])
     before = json.dumps([sorted(listings), sold], sort_keys=True)
 
     try:
-        league = pick_league(os.environ.get("POE_LEAGUE", "").strip())
+        wanted = os.environ.get("POE_LEAGUE", "").strip()
+        if not wanted and state.get("league") and minutes_since(state.get("league_at", "")) < 360:
+            league = state["league"]
+        else:
+            league = pick_league(wanted)
+            state["league_at"] = now_iso()
         if state.get("league") and state["league"] != league:
             log(f"League changed {state['league']} -> {league}, starting fresh listing list")
             listings, first_run = {}, True
@@ -269,6 +274,10 @@ def run():
         log(f"Check failed: {e}")
         state["last_error"] = str(e)[:300]
         state["last_error_at"] = now_iso()
+        if " 403 " in str(e) or "rate-limiting" in str(e):
+            until = datetime.now(timezone.utc).timestamp() + 60 * 60
+            state["paused_until"] = datetime.fromtimestamp(until, timezone.utc).replace(microsecond=0).isoformat()
+            state["saved_at"] = ""  # make sure the pause gets saved
         if minutes_since(state.get("saved_at", "")) >= SAVE_EVERY_MIN:
             state["saved_at"] = now_iso()
             save_state(state)
@@ -339,6 +348,7 @@ def run():
         "sold": sold,
         "last_check": now_iso(),
         "last_error": None,
+        "paused_until": None,
     })
     pending = any(v.get("misses") for v in listings.values())
     changed = pending or json.dumps([sorted(listings), sold], sort_keys=True) != before
@@ -381,9 +391,10 @@ def watch(minutes):
             commit_and_push()
         except Exception as e:
             log(f"Save crashed: {e}")
-        if time.time() + 60 > end:
+        every = int(os.environ.get("CHECK_EVERY_SECONDS", "300") or 300)
+        if time.time() + every > end:
             break
-        time.sleep(max(5, 60 - (time.time() - started)))
+        time.sleep(max(5, every - (time.time() - started)))
 
 
 if __name__ == "__main__":

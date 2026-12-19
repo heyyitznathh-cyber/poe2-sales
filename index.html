@@ -207,7 +207,7 @@ nav button{position:relative}
     <h2>Shop worth <small>if everything sold</small></h2>
     <div class="purse" id="worth"></div>
     <a class="install" id="tradeLink" style="display:block;text-align:center;text-decoration:none" target="_blank" rel="noopener">Open your shop on the trade site</a>
-    <p class="foot">Watches your shop every minute. Sales reach your phone within a minute or two.<br>An item counts as sold when it leaves the trade site, so one you took down yourself shows here too.</p>
+    <p class="foot">Checks your shop about every 5 minutes.<br>An item counts as sold when it leaves the trade site, so one you took down yourself shows here too.</p>
   </section>
 </div>
 
@@ -377,7 +377,9 @@ function render(){
   $("live").className = "live" + (data.last_error ? " err" : mins > 40 ? " stale" : "");
   $("liveTxt").textContent = data.last_check ? "Checked " + ago(data.last_check) : "Waiting";
   let n = "";
-  if(data.last_error) n += `<div class="notice">The last check failed ${ago(data.last_error_at)}: ${esc(data.last_error)}</div>`;
+  const paused = data.paused_until && new Date(data.paused_until) > new Date();
+  if(paused) n += `<div class="notice warn">The trade site asked the tracker to slow down. Checks start again at ${new Date(data.paused_until).toLocaleTimeString([], {hour:"2-digit", minute:"2-digit"})}. Your listings below are from ${ago(data.last_check)}.</div>`;
+  else if(data.last_error) n += `<div class="notice">The last check failed ${ago(data.last_error_at)}. Checks keep trying every few minutes.</div>`;
   else if(mins > 40 && data.last_check) n += `<div class="notice warn">No update for ${Math.round(mins)} minutes. GitHub's timer may be running late, and checks will catch up when it starts again.</div>`;
   if(data.complete_view === false) n += `<div class="notice warn">You have over 200 listings, more than the trade site shows at once, so some sales may be missed.</div>`;
   $("notices").innerHTML = n;
