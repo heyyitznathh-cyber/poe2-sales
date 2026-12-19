@@ -1,0 +1,16 @@
+{
+  "name": "Ange's Ledger",
+  "short_name": "Ange's Ledger",
+  "description": "NOTIINATE's Path of Exile 2 shop: listings, sales and earnings.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a120d",
+  "theme_color": "#1a120d",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
