@@ -1,0 +1,22 @@
+name = "angesledger"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[triggers]
+crons = ["* * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "angesledger"
+database_id = "__D1_ID__"
+
+[vars]
+OWNER_ACCOUNT = "NOTIINATE#2510"
+CONTACT = "NOTIINATE#2510"
+# trade searches per minute shared across all players (owner always included)
+CHECKS_PER_MINUTE = "6"

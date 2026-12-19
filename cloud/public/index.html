@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1a120d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Ange's Ledger">
+<meta name="description" content="Know the moment your Path of Exile 2 items sell.">
+<title>Ange's Ledger</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --umber:#17100b; --leather:#22170f; --hide:#2d1e14; --seam:#433021; --seam-hi:#5d432c;
+  --brass:#c9a24d; --brass-hi:#ecd08a; --bone:#ece3d1; --ash:#ab9b82; --dust:#7b6b56;
+  --ember:#c8542a; --ember-hi:#f0824f; --verdigris:#6fae98;
+  --unique:#d0803a; --rare:#f2ee7a; --magic:#9b9bff; --normal:#cfcfcf; --currency:#c3b28c; --gem:#3fbfb3;
+  --display:"IM Fell English SC","Times New Roman",serif;
+  --body:"Alegreya Sans",system-ui,sans-serif;
+  --nav-h:66px; --ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--umber);color:var(--bone);font:16px/1.45 var(--body);-webkit-font-smoothing:antialiased}
+body{min-height:100vh;overscroll-behavior-y:contain;
+  background:radial-gradient(130% 55% at 50% -12%,#3d2615 0%,transparent 62%),var(--umber);
+  padding-top:env(safe-area-inset-top)}
+body.app{padding-bottom:calc(var(--nav-h) + env(safe-area-inset-bottom) + 14px)}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--brass-hi);outline-offset:2px;border-radius:6px}
+.wrap{max-width:560px;margin:0 auto;padding:0 18px}
+.hidden{display:none!important}
+
+/* ---------- onboarding ---------- */
+.onb{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:40px 24px calc(30px + env(safe-area-inset-bottom));max-width:460px;margin:0 auto}
+.onb .mark{width:132px;height:132px;margin:0 auto 26px;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55))}
+.onb .mark .spin{transform-origin:66px 66px;animation:turn 40s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+.onb h1{font:400 40px/1 var(--display);text-align:center;margin:0;color:var(--brass-hi)}
+.onb .lede{text-align:center;color:var(--ash);font-size:18px;margin:12px auto 30px;max-width:300px}
+.field{display:block;margin-bottom:8px}
+.field span{display:block;font-weight:700;font-size:15px;margin-bottom:7px}
+.field input{width:100%;padding:15px 16px;border-radius:12px;background:var(--leather);border:1px solid var(--seam-hi);font-size:18px;outline:none}
+.field input:focus{border-color:var(--brass)}
+.hint{color:var(--dust);font-size:14px;margin:0 0 20px}
+.err{color:var(--ember-hi);font-size:14.5px;margin:-10px 0 16px;min-height:1px}
+.cta{width:100%;padding:16px;border-radius:14px;border:0;font-weight:800;font-size:17px;color:#24170a;
+  background:linear-gradient(180deg,#f1d590,#c9a24d);box-shadow:0 10px 24px rgba(201,162,77,.22), inset 0 1px 0 rgba(255,255,255,.5)}
+.cta:active{transform:translateY(1px)}
+.cta[disabled]{opacity:.6}
+.ghost{width:100%;padding:14px;background:none;border:0;color:var(--ash);font-size:16px;margin-top:6px}
+.perks{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:14px}
+.perks li{display:flex;gap:14px;align-items:flex-start;color:var(--ash)}
+.perks b{display:block;color:var(--bone);font-size:16px}
+.perks svg{flex:none;width:26px;height:26px;margin-top:2px;color:var(--brass)}
+.small{color:var(--dust);font-size:13px;text-align:center;margin-top:18px;line-height:1.5}
+
+/* ---------- top bar ---------- */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0 4px}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.brand svg{width:34px;height:34px;flex:none}
+.brand>div{min-width:0}
+.brand h1{font:400 24px/1 var(--display);margin:0;color:var(--brass-hi)}
+.brand small{display:block;font-size:13.5px;color:var(--ash);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.iconbtn{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--leather);border:1px solid var(--seam)}
+.iconbtn svg{width:20px;height:20px}
+
+.status{display:flex;align-items:center;gap:8px;color:var(--ash);font-size:14px;margin:6px 0 0}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--verdigris);box-shadow:0 0 0 3px rgba(111,174,152,.18)}
+.status.stale i{background:var(--brass);box-shadow:0 0 0 3px rgba(201,162,77,.2)}
+.status.err i{background:var(--ember);box-shadow:0 0 0 3px rgba(200,84,42,.22)}
+.status.busy i{animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.25}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;margin:14px 0 18px;padding:24px 20px 22px;border-radius:6px;overflow:hidden;
+  background:linear-gradient(160deg,#3d2a1a 0%,#2a1c12 60%,#24180f 100%);
+  border:1px solid #5b402a;box-shadow:inset 0 0 0 4px #22170f, inset 0 0 0 5px #4c3523, 0 18px 36px rgba(0,0,0,.45)}
+.hero .kicker{font:italic 400 15.5px var(--body);color:var(--ash)}
+.hero .item{font:400 31px/1.06 var(--display);margin:7px 0 4px;max-width:72%;overflow-wrap:anywhere}
+.hero .base{color:var(--ash);font-size:15px}
+.hero .price{display:flex;align-items:center;gap:9px;margin-top:16px}
+.hero .price b{font:400 42px/1 var(--display);color:var(--brass-hi)}
+.hero .price span{font-size:18px;color:var(--brass)}
+.hero .price .cur-ic{width:36px;height:36px;margin:0}
+.hero .when{color:var(--ash);font-size:14px;margin-top:8px}
+.seal{position:absolute;right:12px;top:14px;width:96px;height:96px;transform:rotate(-14deg);filter:drop-shadow(0 5px 7px rgba(0,0,0,.5))}
+.seal.stamp{animation:stamp .55s cubic-bezier(.2,1.6,.4,1)}
+@keyframes stamp{0%{transform:rotate(-14deg) scale(2.3);opacity:0}100%{transform:rotate(-14deg) scale(1);opacity:1}}
+.hero.quiet .seal{opacity:.3;filter:grayscale(.8)}
+.hero .bar{height:4px;border-radius:2px;background:var(--seam);margin-top:16px;overflow:hidden}
+.hero .bar i{display:block;height:100%;width:40%;background:var(--brass);animation:slide 1.6s var(--ease) infinite}
+@keyframes slide{from{transform:translateX(-100%)}to{transform:translateX(260%)}}
+
+/* ---------- purse ---------- */
+.purse{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 8px;margin:0 -2px 4px;scrollbar-width:none}
+.purse::-webkit-scrollbar{display:none}
+.coin{flex:none;display:flex;align-items:center;gap:10px;padding:8px 15px 8px 8px;border-radius:40px;background:var(--leather);border:1px solid var(--seam)}
+.disc{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font:400 15px var(--display);color:#2a1a0c;background:radial-gradient(circle at 35% 30%,#fff3c4,var(--brass) 55%,#7d5c22)}
+.disc.pic{background:radial-gradient(circle at 50% 40%,#3a2a1a,#120c08 72%);border:1px solid var(--seam-hi)}
+.disc.pic img{width:31px;height:31px;object-fit:contain}
+.coin b{font:400 20px/1 var(--display)}
+.coin small{display:block;color:var(--ash);font-size:12.5px}
+.purse .none{color:var(--dust);font-style:italic;padding:8px 2px}
+.cur-ic{width:18px;height:18px;object-fit:contain;vertical-align:-4px;margin-right:3px}
+
+h2{font:400 22px var(--display);color:var(--brass-hi);margin:20px 0 10px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+h2 small{font:400 14px var(--body);color:var(--ash)}
+
+/* ---------- tools ---------- */
+.tools{display:flex;gap:8px;margin-bottom:10px}
+.search{flex:1;min-width:0;display:flex;align-items:center;gap:8px;background:var(--leather);border:1px solid var(--seam);border-radius:10px;padding:0 12px}
+.search svg{width:16px;height:16px;flex:none;opacity:.6}
+.search input{flex:1;min-width:0;background:none;border:0;outline:none;padding:11px 0}
+.search input::placeholder{color:var(--dust)}
+select{flex:none;width:122px;background:var(--leather);border:1px solid var(--seam);border-radius:10px;padding:0 10px}
+.chips{display:flex;gap:6px;overflow-x:auto;margin-bottom:12px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--seam);background:none;border-radius:20px;padding:5px 13px;font-size:14px;color:var(--ash)}
+.chip.on{background:var(--hide);border-color:var(--brass);color:var(--brass-hi)}
+
+/* ---------- ledger ---------- */
+.ledger{border-top:1px solid var(--seam)}
+.line{border-bottom:1px solid var(--seam)}
+.row{width:100%;display:flex;align-items:center;gap:12px;padding:11px 2px;background:none;border:0;text-align:left}
+.ico{width:46px;height:46px;flex:none;display:grid;place-items:center;border-radius:6px;background:#100a06;border:1px solid #3a2a1c}
+.ico img{max-width:42px;max-height:42px}
+.ico .ph{width:16px;height:16px;transform:rotate(45deg);border:1.5px solid var(--dust)}
+.mid{flex:1;min-width:0}
+.nm{font-weight:700;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sb{color:var(--ash);font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.amt{flex:none;text-align:right}
+.amt b{display:block;font:400 20px/1.1 var(--display);color:var(--brass-hi)}
+.amt span{font-size:12.5px;color:var(--ash)}
+.detail{display:none;padding:0 2px 14px 60px;color:var(--ash);font-size:14px}
+.line.open .detail{display:block}
+.detail dl{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;margin:0 0 10px}
+.detail dt{color:var(--dust)} .detail dd{margin:0;color:var(--bone)}
+.linkbtn{display:inline-block;color:var(--brass-hi);text-decoration:none;border:1px solid var(--brass);border-radius:8px;padding:7px 13px;font-size:14px;background:none}
+.r-Unique{color:var(--unique)} .r-Rare{color:var(--rare)} .r-Magic{color:var(--magic)} .r-Normal{color:var(--normal)} .r-Currency{color:var(--currency)} .r-Gem{color:var(--gem)}
+.day{font:italic 400 15px var(--body);color:var(--ash);padding:14px 2px 4px}
+.sold-tag{color:var(--ember-hi)}
+.empty{padding:34px 10px;text-align:center;color:var(--ash)}
+.empty b{display:block;font:400 21px var(--display);color:var(--bone);margin-bottom:4px}
+
+/* ---------- stats ---------- */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{background:var(--leather);border:1px solid var(--seam);border-radius:8px;padding:12px 14px}
+.tile .v{font:400 24px/1.1 var(--display)}
+.tile .k{color:var(--ash);font-size:13.5px;margin-top:3px}
+.tile.wide{grid-column:1/-1}
+.chart{background:var(--leather);border:1px solid var(--seam);border-radius:8px;padding:14px 12px 8px}
+.chart svg{display:block;width:100%;height:150px}
+.notice{border-left:3px solid var(--ember);background:#2c140c;padding:10px 12px;margin:10px 0;font-size:14px;color:#f2c0a8;border-radius:0 8px 8px 0}
+.notice.warn{border-color:var(--brass);background:#2a2010;color:#f0d9a0}
+.notice button{margin-top:8px}
+
+/* ---------- nav ---------- */
+nav{position:fixed;left:0;right:0;bottom:0;z-index:5;background:rgba(20,13,9,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--seam);padding-bottom:env(safe-area-inset-bottom)}
+nav .in{max-width:560px;margin:0 auto;display:flex;height:var(--nav-h)}
+nav button{position:relative;flex:1;background:none;border:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:var(--dust);font-size:12.5px;font-weight:500}
+nav button svg{width:23px;height:23px}
+nav button.on{color:var(--brass-hi)}
+.badge{position:absolute;top:8px;left:calc(50% + 6px);min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--ember);color:#fff;font-size:11px;font-weight:800;display:none;align-items:center;justify-content:center}
+
+.view{display:none}.view.on{display:block;animation:fade .25s var(--ease)}
+@keyframes fade{from{opacity:.4}to{opacity:1}}
+
+/* ---------- sheet ---------- */
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:20;opacity:0;pointer-events:none;transition:opacity .25s}
+.scrim.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:21;max-width:560px;margin:0 auto;background:#22170f;border-top:1px solid var(--seam-hi);
+  border-radius:22px 22px 0 0;padding:10px 20px calc(24px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .32s var(--ease);max-height:88vh;overflow:auto}
+.sheet.on{transform:none}
+.grab{width:40px;height:5px;border-radius:3px;background:var(--seam-hi);margin:0 auto 14px}
+.sheet h3{font:400 24px var(--display);color:var(--brass-hi);margin:0 0 14px}
+.set{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;border-bottom:1px solid var(--seam)}
+.set:last-of-type{border-bottom:0}
+.set b{display:block;font-size:16px}
+.set small{display:block;color:var(--ash);font-size:13.5px}
+.set .linkbtn{flex:none}
+.switch{flex:none;width:52px;height:31px;border-radius:16px;background:var(--seam);border:0;position:relative;transition:background .2s}
+.switch::after{content:"";position:absolute;top:3px;left:3px;width:25px;height:25px;border-radius:50%;background:var(--bone);transition:transform .2s var(--ease)}
+.switch.on{background:var(--verdigris)}
+.switch.on::after{transform:translateX(21px)}
+.danger{color:var(--ember-hi)!important;border-color:#6b2a20!important}
+
+.toast{position:fixed;left:50%;bottom:calc(var(--nav-h) + env(safe-area-inset-bottom) + 14px);transform:translate(-50%,30px);opacity:0;z-index:30;
+  background:var(--hide);border:1px solid var(--brass);color:var(--bone);padding:12px 16px;border-radius:12px;box-shadow:0 12px 26px rgba(0,0,0,.5);transition:.3s var(--ease);max-width:90vw;font-size:15px}
+.toast.show{transform:translate(-50%,0);opacity:1}
+.foot{color:var(--dust);font-size:12.5px;text-align:center;margin:22px 0 6px;line-height:1.5}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ================= ONBOARDING ================= -->
+<section class="onb hidden" id="onb1">
+  <svg class="mark" viewBox="0 0 132 132" aria-hidden="true">
+    <defs><radialGradient id="cg" cx="38%" cy="32%"><stop offset="0" stop-color="#fff3c4"/><stop offset=".55" stop-color="#c9a24d"/><stop offset="1" stop-color="#6e4f1c"/></radialGradient>
+      <path id="ring" d="M66 66 m-52 0 a52 52 0 1 1 104 0 a52 52 0 1 1 -104 0"/></defs>
+    <circle cx="66" cy="66" r="62" fill="#2a1c12" stroke="#5b402a" stroke-width="2"/>
+    <g class="spin"><text font-family="IM Fell English SC,serif" font-size="11.5" fill="#c9a24d" fill-opacity=".8" letter-spacing="1.2"><textPath href="#ring">Ange the Merchant ✦ Paid in full ✦ Wraeclast ✦</textPath></text></g>
+    <circle cx="66" cy="66" r="40" fill="url(#cg)"/>
+    <circle cx="66" cy="66" r="34" fill="none" stroke="#4d3510" stroke-opacity=".7" stroke-width="1.5"/>
+    <path d="M66 44l15 22-15 22-15-22z" fill="none" stroke="#2a1a0c" stroke-width="4"/>
+    <circle cx="66" cy="66" r="4.5" fill="#2a1a0c"/>
+  </svg>
+  <h1>Ange's Ledger</h1>
+  <p class="lede">Know the moment your Path of Exile 2 items sell.</p>
+  <form id="regForm" autocomplete="off">
+    <label class="field"><span>Your account name</span>
+      <input id="acct" placeholder="Exile#1234" autocapitalize="off" spellcheck="false" required></label>
+    <p class="hint">It's shown next to your listings on the trade site. Include the # and four numbers.</p>
+    <p class="err" id="regErr"></p>
+    <button class="cta" id="regBtn" type="submit">Track my shop</button>
+  </form>
+  <p class="small">Works with Merchant's Tabs on the official trade site.<br>Not affiliated with Grinding Gear Games.</p>
+</section>
+
+<section class="onb hidden" id="onb2">
+  <h1 style="font-size:34px">Get sale alerts</h1>
+  <p class="lede">Ange taps you on the shoulder the moment something sells, even when the app is closed.</p>
+  <ul class="perks">
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8a6 6 0 1112 0c0 7 3 8 3 8H3s3-1 3-8M10 20a2 2 0 004 0"/></svg><div><b>An alert for every sale</b>Item name and price, straight to your lock screen.</div></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Checked around the clock</b>Your shop is watched while you map, sleep or work.</div></li>
+    <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12l5 5L20 6"/></svg><div><b>No other apps needed</b>Alerts come from Ange's Ledger itself.</div></li>
+  </ul>
+  <p class="err" id="pushErr"></p>
+  <button class="cta" id="pushBtn">Turn on alerts</button>
+  <button class="ghost" id="skipPush">Not now</button>
+</section>
+
+<!-- ================= APP ================= -->
+<div class="wrap hidden" id="app">
+  <header class="top">
+    <div class="brand">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#2a1c12" stroke="#c9a24d" stroke-width="3"/><path d="M32 13l14 19-14 19-14-19z" fill="none" stroke="#ecd08a" stroke-width="3"/><circle cx="32" cy="32" r="4.5" fill="#ecd08a"/></svg>
+      <div><h1>Ange's Ledger</h1><small id="who"></small></div>
+    </div>
+    <button class="iconbtn" id="openSettings" aria-label="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 01-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 010-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 014 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 010 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg></button>
+  </header>
+  <div class="status" id="status"><i></i><span id="statusTxt">Loading your shop</span></div>
+  <div id="notices"></div>
+
+  <section class="view on" id="v-shop">
+    <div class="hero" id="hero"></div>
+    <div class="purse" id="purse"></div>
+    <h2>In your shop <small id="shopCount"></small></h2>
+    <div class="tools">
+      <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input id="q" type="search" placeholder="Search your items" autocomplete="off"></label>
+      <select id="sort" aria-label="Sort">
+        <option value="new">Newest</option><option value="old">Oldest</option>
+        <option value="price">Highest price</option><option value="name">A to Z</option>
+      </select>
+    </div>
+    <div class="chips" id="chips"></div>
+    <div class="ledger" id="shopList"></div>
+  </section>
+
+  <section class="view" id="v-sales">
+    <h2>Sales <small id="salesCount"></small></h2>
+    <div class="purse" id="purse2"></div>
+    <div class="ledger" id="salesList"></div>
+  </section>
+
+  <section class="view" id="v-stats">
+    <h2>The last 7 days</h2>
+    <div class="chart" id="chart"></div>
+    <h2>At a glance</h2>
+    <div class="grid" id="tiles"></div>
+    <h2>Shop worth <small>if everything sold</small></h2>
+    <div class="purse" id="worth"></div>
+    <p class="foot">An item counts as sold when it leaves the trade site, so one you take down yourself shows here too.<br>Ange's Ledger is a fan-made tool, not affiliated with Grinding Gear Games.</p>
+  </section>
+</div>
+
+<nav class="hidden" id="nav"><div class="in">
+  <button class="on" data-v="shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 9l1.5-5h13L20 9M4 9v11h16V9M4 9h16M9 20v-6h6v6"/></svg>Shop</button>
+  <button data-v="sales"><span class="badge" id="badge"></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="6" rx="7" ry="2.5"/><path d="M5 6v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5V6M5 10v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4M5 14v4c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-4"/></svg>Sales</button>
+  <button data-v="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 3h11l3 3v15H5z"/><path d="M9 16v-3M12 16V9M15 16v-5"/></svg>Ledger</button>
+</div></nav>
+
+<!-- settings sheet -->
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="setTitle">
+  <div class="grab"></div>
+  <h3 id="setTitle">Settings</h3>
+  <div class="set"><div><b id="setAcct"></b><small id="setFreq"></small></div><button class="linkbtn" id="changeAcct">Change</button></div>
+  <div class="set"><div><b>Sale alerts</b><small id="alertTxt">Get a notification when something sells</small></div><button class="switch" id="alertSwitch" aria-label="Sale alerts"></button></div>
+  <div class="set" id="testRow"><div><b>Test alert</b><small>Send one to this phone now</small></div><button class="linkbtn" id="testAlert">Send</button></div>
+  <div class="set" id="installRow" style="display:none"><div><b>Install the app</b><small>Add Ange's Ledger to your home screen</small></div><button class="linkbtn" id="installBtn">Install</button></div>
+  <div class="set" id="tradeRow"><div><b>Trade site</b><small>See your shop as buyers see it</small></div><a class="linkbtn" id="tradeLink" target="_blank" rel="noopener">Open</a></div>
+  <div class="set"><div><b>Sign out</b><small>Stops tracking and deletes your data from the server</small></div><button class="linkbtn danger" id="signOut">Sign out</button></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const RANK = {mirror:9, divine:8, exalted:6, chaos:5, annul:4, vaal:3, regal:3, alch:2};
+const COIN_LETTER = {divine:"D", exalted:"E", chaos:"C", mirror:"M", annul:"A", vaal:"V", regal:"R", alch:"Al"};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const store = {
+  get(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } },
+  set(k,v){ try{ v == null ? localStorage.removeItem(k) : localStorage.setItem(k,v); }catch(e){} },
+};
+let token = store.get("ledger-token");
+let data = null, view = "shop", rarity = "All", lastSoldKey = null, seenSales = null, pollTimer = null;
+
+async function api(path, body){
+  const r = await fetch("/api/" + path, {
+    method: body ? "POST" : "GET",
+    headers: {"Content-Type":"application/json", ...(token ? {Authorization:"Bearer " + token} : {})},
+    body: body ? JSON.stringify(body) : undefined, cache: "no-store",
+  });
+  const j = await r.json().catch(() => ({}));
+  if(!r.ok){ const e = new Error(j.error || ("Error " + r.status)); e.status = r.status; throw e; }
+  return j;
+}
+
+/* ---------- helpers ---------- */
+function ago(iso){
+  if(!iso) return "";
+  const m = Math.max(0, Math.round((Date.now() - new Date(iso)) / 60000));
+  if(m < 1) return "just now"; if(m < 60) return m + " min ago";
+  const h = Math.round(m/60); if(h < 24) return h + (h===1?" hour ago":" hours ago");
+  const d = Math.round(h/24); return d + (d===1?" day ago":" days ago");
+}
+function dur(ms){
+  const m = Math.round(ms/60000); if(m < 60) return Math.max(1,m) + " min";
+  const h = m/60; if(h < 24) return (h<10?h.toFixed(1):Math.round(h)) + " hours";
+  const d = h/24; return (d<10?d.toFixed(1):Math.round(d)) + " days";
+}
+const curName = it => (it.price_text||"").replace(/^[\d.]+\s*/, "");
+const amtNum = it => it.price_amount == null ? "" : +(+it.price_amount).toFixed(2);
+const listedAt = it => it.listed_at || it.first_seen;
+const value = it => (RANK[it.price_currency] || 1) * 1e6 + (+it.price_amount || 0);
+const curInfo = k => (data && data.currency && data.currency[k]) || null;
+const curIcon = k => { const c = curInfo(k); return c && c.icon ? `<img class="cur-ic" src="${esc(c.icon)}" alt="" onerror="this.remove()">` : ""; };
+const icon = it => it.icon ? `<img src="${esc(it.icon)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'ph'}))">` : `<span class="ph"></span>`;
+const freqText = () => !data ? "" : data.check_every_min <= 1 ? "every minute" : `about every ${data.check_every_min} minutes`;
+
+function toast(msg){ const t = $("toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(t._h); t._h = setTimeout(()=>t.classList.remove("show"), 4200); }
+
+/* ---------- screens ---------- */
+function show(screen){
+  ["onb1","onb2","app","nav"].forEach(id => $(id).classList.add("hidden"));
+  document.body.classList.toggle("app", screen === "app");
+  if(screen === "app"){ $("app").classList.remove("hidden"); $("nav").classList.remove("hidden"); }
+  else $(screen).classList.remove("hidden");
+}
+
+/* ---------- rendering ---------- */
+function lineHTML(it, sold){
+  const r = it.rarity || "Normal", stack = it.stack > 1 ? " x" + it.stack : "";
+  const sub = sold ? `<span class="sold-tag">Sold ${ago(it.sold_at)}</span>` : (it.base || `Listed ${ago(listedAt(it))}`);
+  const fmt = d => esc(new Date(d).toLocaleString([], {dateStyle:"medium", timeStyle:"short"}));
+  const rows = [
+    it.base && ["Base", esc(it.base)], it.ilvl && ["Item level", esc(it.ilvl)],
+    listedAt(it) && ["Listed", fmt(listedAt(it))], sold && ["Sold", fmt(it.sold_at)],
+    sold && listedAt(it) && ["Took", dur(new Date(it.sold_at) - new Date(listedAt(it)))], it.tab && ["Tab", esc(it.tab)],
+  ].filter(Boolean).map(([k,v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("");
+  const trade = !sold && data.trade_link ? `<a class="linkbtn" href="${esc(data.trade_link)}" target="_blank" rel="noopener">Find it on the trade site</a>` : "";
+  return `<div class="line"><button class="row" aria-expanded="false">
+    <span class="ico">${icon(it)}</span>
+    <span class="mid"><div class="nm r-${esc(r)}">${esc(it.name)}${stack}</div><div class="sb">${sub}</div></span>
+    <span class="amt"><b>${esc(amtNum(it))}</b><span>${curIcon(it.price_currency)}${esc(curName(it))}</span></span>
+  </button><div class="detail"><dl>${rows}</dl>${trade}</div></div>`;
+}
+
+const sealSVG = () => `<svg class="seal" id="seal" viewBox="0 0 100 100" aria-hidden="true">
+  <defs><radialGradient id="wax" cx="40%" cy="35%"><stop offset="0" stop-color="#f0824f"/><stop offset=".6" stop-color="#b8471f"/><stop offset="1" stop-color="#6e220b"/></radialGradient>
+  <path id="arc" d="M50 50 m-31 0 a31 31 0 1 1 62 0 a31 31 0 1 1 -62 0"/></defs>
+  <path d="M50 4c6 0 8 5 13 6s10-2 14 2 1 9 4 13 8 6 8 12-5 8-6 13 2 10-2 14-9 1-13 4-6 8-12 8-8-5-13-6-10 2-14-2-1-9-4-13-8-6-8-12 5-8 6-13-2-10 2-14 9-1 13-4 6-8 12-8z" fill="url(#wax)"/>
+  <circle cx="50" cy="50" r="27" fill="none" stroke="#f6b08b" stroke-opacity=".55" stroke-width="1.5"/>
+  <text font-family="IM Fell English SC,serif" font-size="11" fill="#ffd9c2" fill-opacity=".85"><textPath href="#arc">Ange the Merchant ✦ Paid in full ✦</textPath></text>
+  <text x="50" y="57" text-anchor="middle" font-family="IM Fell English SC,serif" font-size="21" fill="#fff1e6">Sold</text></svg>`;
+
+function renderHero(listings, sold){
+  const h = $("hero"), last = sold[0];
+  if(!data.baseline_done){
+    h.className = "hero quiet";
+    h.innerHTML = `<div class="kicker">Opening the ledger</div><div class="item">Looking up ${esc(data.account)}</div>
+      <div class="when">Your first check runs within ${data.check_every_min <= 1 ? "a minute" : "about " + data.check_every_min + " minutes"}. You can close the app.</div><div class="bar"><i></i></div>`;
+    return;
+  }
+  if(last){
+    const key = last.sold_at + last.name;
+    h.className = "hero";
+    h.innerHTML = `${sealSVG()}<div class="kicker">Your latest sale</div>
+      <div class="item r-${esc(last.rarity||"Normal")}">${esc(last.name)}</div>
+      ${last.base ? `<div class="base">${esc(last.base)}</div>` : ""}
+      <div class="price">${curIcon(last.price_currency)}<b>${esc(amtNum(last))}</b><span>${esc(curName(last))}</span></div>
+      <div class="when">Sold ${ago(last.sold_at)}${listedAt(last) ? `, ${dur(new Date(last.sold_at)-new Date(listedAt(last)))} after listing` : ""}</div>`;
+    if(lastSoldKey && lastSoldKey !== key) $("seal").classList.add("stamp");
+    lastSoldKey = key;
+  } else {
+    h.className = "hero quiet";
+    h.innerHTML = `${sealSVG()}<div class="kicker">Your shop is open</div>
+      <div class="item">${listings.length} item${listings.length===1?"":"s"} waiting for a buyer</div>
+      <div class="when">Your first sale will be stamped here.</div>`;
+  }
+}
+
+function purseHTML(items, empty){
+  const t = {};
+  items.forEach(s => { if(s.price_amount == null || !s.price_currency) return;
+    const k = s.price_currency; t[k] = t[k] || {n:0, name:curName(s)}; t[k].n += +s.price_amount; });
+  const keys = Object.keys(t).sort((a,b) => (RANK[b]||1) - (RANK[a]||1) || t[b].n - t[a].n);
+  if(!keys.length) return `<div class="none">${empty}</div>`;
+  return keys.map(k => { const c = curInfo(k);
+    const disc = c && c.icon ? `<span class="disc pic"><img src="${esc(c.icon)}" alt="" onerror="const d=this.parentNode;d.classList.remove('pic');d.textContent='${esc(COIN_LETTER[k] || (c.name||"?")[0])}'"></span>` : `<span class="disc">${esc(COIN_LETTER[k] || t[k].name[0] || "?")}</span>`;
+    return `<div class="coin">${disc}<span><b>${+t[k].n.toFixed(2)}</b><small>${esc(c ? c.name : t[k].name)}</small></span></div>`; }).join("");
+}
+
+function renderShop(listings){
+  const q = $("q").value.trim().toLowerCase(), sort = $("sort").value;
+  const rarities = ["All", ...new Set(listings.map(i => i.rarity || "Normal"))];
+  if(!rarities.includes(rarity)) rarity = "All";
+  $("chips").innerHTML = rarities.length > 2 ? rarities.map(r => `<button class="chip ${r===rarity?"on":""}" data-r="${esc(r)}">${esc(r)}</button>`).join("") : "";
+  const list = listings.filter(i => (rarity==="All" || (i.rarity||"Normal")===rarity) && (!q || (i.name+" "+(i.base||"")).toLowerCase().includes(q)));
+  const by = {new:(a,b)=>new Date(listedAt(b))-new Date(listedAt(a)), old:(a,b)=>new Date(listedAt(a))-new Date(listedAt(b)),
+              price:(a,b)=>value(b)-value(a), name:(a,b)=>a.name.localeCompare(b.name)};
+  list.sort(by[sort]);
+  $("shopCount").textContent = data.baseline_done ? (data.total_on_site ?? listings.length) : "";
+  $("shopList").innerHTML = list.length ? list.map(it => lineHTML(it,false)).join("")
+    : !data.baseline_done ? `<div class="empty"><b>Fetching your listings</b>They'll appear here after the first check.</div>`
+    : listings.length ? `<div class="empty"><b>No matches</b>Try another search or filter.</div>`
+    : `<div class="empty"><b>Nothing listed</b>Give Ange something to sell in your Merchant's Tab and it shows up here.</div>`;
+}
+
+function renderSales(sold){
+  $("salesCount").textContent = sold.length ? sold.length + " total" : "";
+  $("purse2").innerHTML = purseHTML(sold, "Earnings show up after your first sale.");
+  if(!sold.length){ $("salesList").innerHTML = `<div class="empty"><b>No sales yet</b>When something sells you'll get an alert, and it lands here.</div>`; return; }
+  const today = new Date().toDateString(), yest = new Date(Date.now()-864e5).toDateString();
+  let html = "", lastDay = "";
+  sold.forEach(it => {
+    const d = new Date(it.sold_at).toDateString();
+    if(d !== lastDay){ lastDay = d; html += `<div class="day">${d===today?"Today":d===yest?"Yesterday":new Date(it.sold_at).toLocaleDateString([], {weekday:"long", day:"numeric", month:"short"})}</div>`; }
+    html += lineHTML(it, true);
+  });
+  $("salesList").innerHTML = html;
+}
+
+function renderStats(listings, sold){
+  const days = [...Array(7)].map((_,k) => { const d = new Date(); d.setHours(0,0,0,0); d.setDate(d.getDate()-(6-k)); return d; });
+  const counts = days.map(d => sold.filter(s => { const t = new Date(s.sold_at); return t >= d && t < new Date(+d+864e5); }).length);
+  const max = Math.max(1, ...counts), W = 320, H = 150, bw = 30, gap = (W - 7*bw) / 6;
+  $("chart").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Sales per day over the last 7 days">${counts.map((c,k) => {
+    const h = c ? Math.max(6, (c/max)*(H-48)) : 2, x = k*(bw+gap), y = H-22-h;
+    return `<rect x="${x}" y="${y}" width="${bw}" height="${h}" rx="2" fill="${k===6?"#ecd08a":"#c9a24d"}" fill-opacity="${c?1:.35}"/>
+      ${c?`<text x="${x+bw/2}" y="${y-6}" text-anchor="middle" fill="#ece3d1" font-size="13" font-family="Alegreya Sans">${c}</text>`:""}
+      <text x="${x+bw/2}" y="${H-4}" text-anchor="middle" fill="#ab9b82" font-size="12" font-family="Alegreya Sans">${k===6?"Today":days[k].toLocaleDateString([], {weekday:"short"})}</text>`; }).join("")}</svg>`;
+  const times = sold.filter(s => listedAt(s)).map(s => new Date(s.sold_at) - new Date(listedAt(s))).filter(t => t > 0);
+  const best = sold.slice().sort((a,b) => value(b)-value(a))[0];
+  const oldest = listings.slice().sort((a,b)=>new Date(listedAt(a))-new Date(listedAt(b)))[0];
+  $("tiles").innerHTML = `
+    <div class="tile"><div class="v">${counts.reduce((a,b)=>a+b,0)}</div><div class="k">Sold this week</div></div>
+    <div class="tile"><div class="v">${listings.length}</div><div class="k">Still for sale</div></div>
+    <div class="tile"><div class="v">${times.length ? dur(times.reduce((a,b)=>a+b,0)/times.length) : "–"}</div><div class="k">Average time to sell</div></div>
+    <div class="tile"><div class="v">${times.length ? dur(Math.min(...times)) : "–"}</div><div class="k">Fastest sale</div></div>
+    <div class="tile wide"><div class="v ${best?"r-"+esc(best.rarity||"Normal"):""}">${best?esc(best.name):"–"}</div><div class="k">${best?"Best sale, "+esc(best.price_text):"Best sale"}</div></div>
+    <div class="tile wide"><div class="v">${oldest?esc(oldest.name):"–"}</div><div class="k">${oldest?"Waiting longest, "+ago(listedAt(oldest)).replace(" ago","")+" without a buyer. Maybe drop the price?":"Waiting longest"}</div></div>`;
+  $("worth").innerHTML = purseHTML(listings, "Nothing listed right now.");
+}
+
+function render(){
+  if(!data) return;
+  const listings = Object.values(data.listings || {}), sold = data.sold || [];
+  $("who").textContent = data.account + (data.league ? ", " + data.league : "");
+  const every = Math.max(1, data.check_every_min || 1);
+  const mins = data.last_check ? (Date.now() - new Date(data.last_check)) / 60000 : 0;
+  const stale = data.baseline_done && mins > every * 3 + 10;
+  $("status").className = "status" + (data.last_error ? " err" : stale ? " stale" : "");
+  $("statusTxt").textContent = data.last_check ? `Checked ${ago(data.last_check)}, watching ${freqText()}` : `Watching ${freqText()}`;
+
+  let n = "";
+  if(data.last_error) n += `<div class="notice">The last check hit a problem: ${esc(data.last_error)}. Check your account name in Settings.</div>`;
+  if(data.complete_view === false) n += `<div class="notice warn">You have over 200 listings, more than the trade site shows at once, so some sales may be missed.</div>`;
+  if(!data.alerts && store.get("ledger-push-nag") !== "off" && "PushManager" in window)
+    n += `<div class="notice warn">Sale alerts are off on this phone.<br><button class="linkbtn" id="nagOn">Turn on alerts</button></div>`;
+  $("notices").innerHTML = n;
+
+  renderHero(listings, sold);
+  $("purse").innerHTML = purseHTML(sold, "Your earnings will stack up here.");
+  renderShop(listings); renderSales(sold); renderStats(listings, sold);
+  renderSettings();
+
+  if(seenSales !== null && sold.length > seenSales){
+    const fresh = sold.length - seenSales;
+    toast(fresh === 1 ? `Sold: ${sold[0].name} for ${sold[0].price_text}` : `${fresh} new sales`);
+    if(navigator.vibrate) navigator.vibrate([60,40,60]);
+    if(view !== "sales"){ const b = $("badge"); b.textContent = fresh; b.style.display = "flex"; }
+  }
+  seenSales = sold.length;
+  store.set("ledger-cache", JSON.stringify(data));
+}
+
+function renderSettings(){
+  if(!data) return;
+  $("setAcct").textContent = data.account;
+  $("setFreq").textContent = `Checked ${freqText()}` + (data.players > 1 ? `, ${data.players} players on Ange's Ledger` : "");
+  $("alertSwitch").classList.toggle("on", !!data.alerts);
+  $("alertTxt").textContent = data.alerts ? "On for this phone" : "Get a notification when something sells";
+  $("testRow").style.display = data.alerts ? "" : "none";
+  $("tradeRow").style.display = data.trade_link ? "" : "none";
+  if(data.trade_link) $("tradeLink").href = data.trade_link;
+}
+
+async function load(manual){
+  $("status").classList.add("busy");
+  try{
+    data = await api("shop"); render();
+    if(manual) toast("Up to date");
+  }catch(e){
+    if(e.status === 401){ signOutLocal(); return; }
+    if(!data){ try{ data = JSON.parse(store.get("ledger-cache")); }catch(_){}
+      if(data){ render(); toast("Offline, showing your last update"); } }
+    else if(manual) toast("Couldn't refresh. Check your connection.");
+  }finally{ $("status").classList.remove("busy"); }
+}
+
+function startApp(){
+  show("app");
+  const tab = new URLSearchParams(location.search).get("tab");
+  if(tab) switchView(tab);
+  load(); clearInterval(pollTimer); pollTimer = setInterval(load, 30000);
+}
+
+/* ---------- alerts ---------- */
+function urlB64ToUint8(b64){ const p = "=".repeat((4 - b64.length % 4) % 4); const s = atob((b64 + p).replace(/-/g,"+").replace(/_/g,"/")); return Uint8Array.from(s, c => c.charCodeAt(0)); }
+async function enableAlerts(){
+  if(!("serviceWorker" in navigator) || !("PushManager" in window))
+    throw new Error("This browser can't show alerts. On iPhone, add Ange's Ledger to your home screen first, then turn alerts on from there.");
+  const perm = await Notification.requestPermission();
+  if(perm !== "granted") throw new Error("Notifications are blocked. Allow them for Ange's Ledger in your phone's settings, then try again.");
+  const reg = await navigator.serviceWorker.ready;
+  const { vapidPublicKey } = await api("config");
+  let sub = await reg.pushManager.getSubscription();
+  if(!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: urlB64ToUint8(vapidPublicKey) });
+  await api("push", { subscription: sub.toJSON() });
+}
+async function disableAlerts(){
+  try{ const reg = await navigator.serviceWorker.ready; const sub = await reg.pushManager.getSubscription(); if(sub) await sub.unsubscribe(); }catch(e){}
+  await api("push/off", {});
+}
+
+/* ---------- sign-in / out ---------- */
+$("regForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  const account = $("acct").value.trim().replace(/\s*#\s*/, "#");
+  $("regErr").textContent = "";
+  if(!/^[^#\s]{2,40}#\d{4}$/.test(account)){ $("regErr").textContent = "Include the # and four numbers, like Exile#1234."; return; }
+  $("regBtn").disabled = true; $("regBtn").textContent = "Opening your ledger";
+  try{
+    const r = await api("register", { account });
+    token = r.token; store.set("ledger-token", token);
+    show("onb2");
+  }catch(err){ $("regErr").textContent = err.message || "Couldn't reach the server. Check your connection."; }
+  finally{ $("regBtn").disabled = false; $("regBtn").textContent = "Track my shop"; }
+});
+$("pushBtn").addEventListener("click", async () => {
+  $("pushErr").textContent = ""; $("pushBtn").disabled = true;
+  try{ await enableAlerts(); startApp(); toast("Alerts are on"); }
+  catch(e){ $("pushErr").textContent = e.message; }
+  finally{ $("pushBtn").disabled = false; }
+});
+$("skipPush").addEventListener("click", startApp);
+
+function signOutLocal(){
+  token = null; data = null; seenSales = null; lastSoldKey = null;
+  store.set("ledger-token", null); store.set("ledger-cache", null);
+  clearInterval(pollTimer); closeSheet(); show("onb1");
+}
+
+/* ---------- settings sheet ---------- */
+function openSheet(){ renderSettings(); $("scrim").classList.add("on"); $("sheet").classList.add("on"); }
+function closeSheet(){ $("scrim").classList.remove("on"); $("sheet").classList.remove("on"); }
+$("openSettings").addEventListener("click", openSheet);
+$("scrim").addEventListener("click", closeSheet);
+$("alertSwitch").addEventListener("click", async () => {
+  const on = !$("alertSwitch").classList.contains("on");
+  $("alertSwitch").classList.toggle("on", on);
+  try{ if(on){ await enableAlerts(); toast("Alerts are on"); } else { await disableAlerts(); toast("Alerts are off"); } await load(); }
+  catch(e){ $("alertSwitch").classList.toggle("on", !on); toast(e.message); }
+});
+$("testAlert").addEventListener("click", async () => {
+  try{ const r = await api("test-alert", {}); toast(r.sent ? "Test alert sent" : "No alert could be delivered. Turn alerts off and on again."); }
+  catch(e){ toast(e.message); }
+});
+$("changeAcct").addEventListener("click", async () => {
+  const account = (prompt("New account name (with # number)", data ? data.account : "") || "").trim().replace(/\s*#\s*/, "#");
+  if(!account) return;
+  try{ await api("account", { account }); seenSales = null; lastSoldKey = null; await load(); toast("Now tracking " + account); }
+  catch(e){ toast(e.message); }
+});
+$("signOut").addEventListener("click", async () => {
+  if(!confirm("Sign out? Your sales history will be deleted from the server.")) return;
+  try{ await disableAlerts(); await api("delete", {}); }catch(e){}
+  signOutLocal(); toast("Signed out");
+});
+
+/* ---------- interactions ---------- */
+function switchView(v){
+  if(!["shop","sales","stats"].includes(v)) return;
+  view = v;
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b.dataset.v === v));
+  document.querySelectorAll(".view").forEach(s => s.classList.toggle("on", s.id === "v-"+v));
+  if(v === "sales") $("badge").style.display = "none";
+  window.scrollTo({top:0});
+}
+document.addEventListener("click", async e => {
+  const row = e.target.closest(".row");
+  if(row){ const line = row.parentElement, open = !line.classList.contains("open"); line.classList.toggle("open", open); row.setAttribute("aria-expanded", open); return; }
+  const chip = e.target.closest(".chip");
+  if(chip){ rarity = chip.dataset.r; renderShop(Object.values(data.listings||{})); return; }
+  const nb = e.target.closest("nav button");
+  if(nb){ switchView(nb.dataset.v); return; }
+  if(e.target.id === "nagOn"){ try{ await enableAlerts(); toast("Alerts are on"); load(); }catch(err){ toast(err.message); } }
+});
+$("q").addEventListener("input", () => data && renderShop(Object.values(data.listings||{})));
+$("sort").addEventListener("change", () => data && renderShop(Object.values(data.listings||{})));
+$("status").addEventListener("click", () => token && load(true));
+document.addEventListener("visibilitychange", () => { if(!document.hidden && token) load(); });
+
+let deferred = null;
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); deferred = e; $("installRow").style.display = ""; });
+$("installBtn").addEventListener("click", async () => { if(!deferred) return; deferred.prompt(); await deferred.userChoice; deferred = null; $("installRow").style.display = "none"; });
+if("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(()=>{});
+
+token ? startApp() : show("onb1");
+</script>
+</body>
+</html>
