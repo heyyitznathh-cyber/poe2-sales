@@ -1,4 +1,3 @@
-2026-12-19T11:26:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
 2026-12-19T11:27:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
 2026-12-19T11:28:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
 2026-12-19T11:29:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
@@ -18,3 +17,5 @@
 2026-12-19T11:43:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
 2026-12-19T11:44:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
 2026-12-19T11:45:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
+2026-12-19T12:48:13+00:00 OK 200 | Sold: Rift Finger - 3 Divine | {"id":"OJxDbUlZH8v6","time":1797684493,"expires":1797727693,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Rift Finger - 3 Divine","message":"Rift Finger (Amethyst Ring)\nPrice: 3 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
+
