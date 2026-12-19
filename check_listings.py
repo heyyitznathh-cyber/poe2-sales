@@ -74,6 +74,7 @@ def http_json(method, url, body=None):
 def send_push(topic, title, message, click=None, tags="moneybag", priority="high"):
     if not topic:
         log("No NTFY_TOPIC set - skipping phone push")
+        alert_log("SKIPPED | NTFY_TOPIC secret is empty or not visible to the workflow")
         return
     # JSON publishing: title and message travel in the body, so nothing gets lost
     payload = {
@@ -210,6 +211,9 @@ def run():
     topic = os.environ.get("NTFY_TOPIC", "").strip()
     dash = os.environ.get("DASHBOARD_URL", "").strip() or None
 
+    alert_log(f"RUN | event={os.environ.get('GITHUB_EVENT_NAME')} test={os.environ.get('TEST_ALERT')} "
+              f"topic_set={bool(topic)} topic_len={len(topic)} "
+              f"topic_ok={topic == 'notiinate-poe2-' + topic[-8:] if topic else False}")
     if os.environ.get("TEST_ALERT", "").lower() == "true":
         send_push(topic, "PoE2 Sales Tracker is connected",
                   f"Test alert for {account}. You'll get a push like this when an item sells.",
