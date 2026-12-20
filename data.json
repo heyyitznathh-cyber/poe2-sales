@@ -375,8 +375,8 @@
   }
  ],
  "last_check": "2026-12-19T23:25:35+00:00",
- "last_error": null,
- "saved_at": "2026-12-19T23:25:35+00:00",
+ "last_error": "Trade site error 403 for https://www.pathofexile.com/api/trade2/search/poe2/Conquerors%20of%20Wraeclast: {\n    \"error\": {\n        \"code\": 6,\n        \"message\": \"Forbidden\"\n    }\n}",
+ "saved_at": "2026-12-20T02:16:10+00:00",
  "currency": {
   "wisdom": {
    "name": "Scroll of Wisdom",
@@ -2968,7 +2968,7 @@
   }
  },
  "currency_at": "2026-12-19T05:30:12+00:00",
- "last_error_at": "2026-12-19T11:41:48+00:00",
+ "last_error_at": "2026-12-20T02:16:10+00:00",
  "league_at": "2026-12-19T20:27:51+00:00",
- "paused_until": null
+ "paused_until": "2026-12-20T03:16:10+00:00"
 }
