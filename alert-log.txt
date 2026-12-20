@@ -1,13 +1,3 @@
-2026-12-19T11:29:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
-2026-12-19T11:30:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
-2026-12-19T11:31:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
-2026-12-19T11:32:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
-2026-12-19T11:33:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
-2026-12-19T11:34:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
-2026-12-19T11:35:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
-2026-12-19T11:36:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
-2026-12-19T11:37:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
-2026-12-19T11:38:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
 2026-12-19T11:39:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
 2026-12-19T11:40:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
 2026-12-19T11:41:47+00:00 RUN | event=schedule test= topic_set=True topic_len=23 topic_ok=True
@@ -18,4 +8,14 @@
 2026-12-19T12:48:13+00:00 OK 200 | Sold: Rift Finger - 3 Divine | {"id":"OJxDbUlZH8v6","time":1797684493,"expires":1797727693,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Rift Finger - 3 Divine","message":"Rift Finger (Amethyst Ring)\nPrice: 3 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
 
 2026-12-20T19:14:20+00:00 OK 200 | Sold: Chimeric Song - 1 Divine | {"id":"XD0lnNdo7q50","time":1797794060,"expires":1797837260,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Chimeric Song - 1 Divine","message":"Chimeric Song (Ritual Dagger)\nPrice: 1 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
+
+2026-12-20T22:34:18+00:00 OK 200 | Sold: Gale Sole - 5 Chaos | {"id":"I8UUStU6SM3k","time":1797806058,"expires":1797849258,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Gale Sole - 5 Chaos","message":"Gale Sole (Wanderer Shoes)\nPrice: 5 Chaos\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
+
+2026-12-20T22:34:19+00:00 OK 200 | Sold: Tempest Grasp - 1 Divine | {"id":"sS7o88CSRQMi","time":1797806059,"expires":1797849259,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Tempest Grasp - 1 Divine","message":"Tempest Grasp (Ruby Ring)\nPrice: 1 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
+
+2026-12-20T22:34:19+00:00 OK 200 | Sold: Brimstone Eye - 3 Divine | {"id":"gPlc9g3oeZjH","time":1797806059,"expires":1797849259,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Brimstone Eye - 3 Divine","message":"Brimstone Eye (Topaz Ring)\nPrice: 3 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
+
+2026-12-20T22:34:20+00:00 OK 200 | Sold: Behemoth Circle - 1 Divine | {"id":"rhNQshTIHEYU","time":1797806060,"expires":1797849260,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Behemoth Circle - 1 Divine","message":"Behemoth Circle (Topaz Ring)\nPrice: 1 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
+
+2026-12-20T22:34:21+00:00 OK 200 | Sold: Miracle Grasp - 1 Divine | {"id":"iWUc6HAF7X20","time":1797806061,"expires":1797849261,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Miracle Grasp - 1 Divine","message":"Miracle Grasp (Steelmail Gauntlets)\nPrice: 1 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
 
