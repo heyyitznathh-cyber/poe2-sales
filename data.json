@@ -1,9 +1,9 @@
 {
- "full_refresh_at": "2026-12-21T01:35:37+00:00",
+ "full_refresh_at": "2026-12-21T07:56:55+00:00",
  "account": "NOTIINATE#2510",
  "league": "Conquerors of Wraeclast",
  "trade_link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6tWKi5JLCktVrKqVsovKMnMz1OyUkrMq1Sq1VFKy8wpSS0CS5UUJaakxiMJIDETk5PzS_NKQMzMvIJSIEPJzz_E09PPMcRV2cjU0ECpFgQAsx27a2oAAAA",
- "total_on_site": 23,
+ "total_on_site": 24,
  "complete_view": true,
  "listings": {
   "0e9555e21a2c90344ffa5024f1c61a41c4b3ab5fe186e55589b917af913451e6": {
@@ -181,10 +181,10 @@
    "ilvl": 80,
    "stack": null,
    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1NhcHBoaXJlSmV3ZWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/976a8c1642/SapphireJewel.png",
-   "price_amount": 2,
+   "price_amount": 1,
    "price_currency": "divine",
-   "price_text": "2 Divine",
-   "listed_at": "2026-12-19T12:08:35Z",
+   "price_text": "1 Divine",
+   "listed_at": "2026-12-21T02:12:18Z",
    "tab": "Gear Store",
    "first_seen": "2026-12-19T05:02:38+00:00"
   },
@@ -198,7 +198,7 @@
    "price_amount": 1,
    "price_currency": "divine",
    "price_text": "1 Divine",
-   "listed_at": "2026-12-19T23:00:23Z",
+   "listed_at": "2026-12-21T02:13:15Z",
    "tab": "Gear Store",
    "first_seen": "2026-12-19T05:02:38+00:00"
   },
@@ -209,10 +209,10 @@
    "ilvl": 80,
    "stack": null,
    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1VuaXF1ZXMvQXBvc3RhdGVzSGVhcnQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/cc73484d32/ApostatesHeart.png",
-   "price_amount": 5,
+   "price_amount": 2,
    "price_currency": "divine",
-   "price_text": "5 Divine",
-   "listed_at": "2026-12-19T12:08:35Z",
+   "price_text": "2 Divine",
+   "listed_at": "2026-12-21T02:12:24Z",
    "tab": "Gear Store",
    "first_seen": "2026-12-19T05:02:38+00:00"
   },
@@ -254,7 +254,7 @@
    "price_amount": 18,
    "price_currency": "chaos",
    "price_text": "18 Chaos",
-   "listed_at": "2026-12-19T22:00:42Z",
+   "listed_at": "2026-12-21T02:12:30Z",
    "tab": "Gear Store",
    "first_seen": "2026-12-19T23:25:35+00:00"
   },
@@ -268,7 +268,7 @@
    "price_amount": 1,
    "price_currency": "divine",
    "price_text": "1 Divine",
-   "listed_at": "2026-12-19T22:03:27Z",
+   "listed_at": "2026-12-21T02:12:13Z",
    "tab": "Gear Store",
    "first_seen": "2026-12-19T23:25:35+00:00"
   },
@@ -279,10 +279,10 @@
    "ilvl": 80,
    "stack": null,
    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL0Jhc2V0eXBlcy8ySEdyZWF0U3dvcmQxMiIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5ab966f48a/2HGreatSword12.png",
-   "price_amount": 2,
+   "price_amount": 1,
    "price_currency": "divine",
-   "price_text": "2 Divine",
-   "listed_at": "2026-12-20T03:42:09Z",
+   "price_text": "1 Divine",
+   "listed_at": "2026-12-21T02:12:34Z",
    "tab": "Gear Store",
    "first_seen": "2026-12-19T23:25:35+00:00"
   },
@@ -296,7 +296,7 @@
    "price_amount": 1,
    "price_currency": "divine",
    "price_text": "1 Divine",
-   "listed_at": "2026-12-20T04:00:21Z",
+   "listed_at": "2026-12-21T02:12:40Z",
    "tab": "Gear Store",
    "first_seen": "2026-12-20T14:53:51+00:00"
   },
@@ -324,9 +324,23 @@
    "price_amount": 7,
    "price_currency": "divine",
    "price_text": "7 Divine",
-   "listed_at": "2026-12-20T03:42:09Z",
+   "listed_at": "2026-12-21T02:12:45Z",
    "tab": "Gear Store",
    "first_seen": "2026-12-20T14:53:51+00:00"
+  },
+  "7d11fd71eb2218f594310f1f002a464730aed86ed32de1e9dd78d13205c3caac": {
+   "name": "Brood Slicer",
+   "base": "Greatsword",
+   "rarity": "Rare",
+   "ilvl": 82,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL0Jhc2V0eXBlcy8ySEdyZWF0U3dvcmQxMiIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5ab966f48a/2HGreatSword12.png",
+   "price_amount": 2,
+   "price_currency": "divine",
+   "price_text": "2 Divine",
+   "listed_at": "2026-12-21T02:12:50Z",
+   "tab": "Gear Store",
+   "first_seen": "2026-12-21T07:56:55+00:00"
   }
  },
  "sold": [
@@ -436,9 +450,9 @@
    "sold_at": "2026-12-19T12:48:13+00:00"
   }
  ],
- "last_check": "2026-12-21T01:35:37+00:00",
+ "last_check": "2026-12-21T07:56:55+00:00",
  "last_error": null,
- "saved_at": "2026-12-21T01:35:37+00:00",
+ "saved_at": "2026-12-21T07:56:55+00:00",
  "currency": {
   "wisdom": {
    "name": "Scroll of Wisdom",
@@ -3031,6 +3045,6 @@
  },
  "currency_at": "2026-12-20T14:53:28+00:00",
  "last_error_at": "2026-12-20T08:40:28+00:00",
- "league_at": "2026-12-20T22:34:11+00:00",
+ "league_at": "2026-12-21T07:56:48+00:00",
  "paused_until": null
 }
