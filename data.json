@@ -1,9 +1,9 @@
 {
- "full_refresh_at": "2026-12-22T06:58:31+00:00",
+ "full_refresh_at": "2026-12-22T14:55:10+00:00",
  "account": "NOTIINATE#2510",
  "league": "Conquerors of Wraeclast",
  "trade_link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6tWKi5JLCktVrKqVsovKMnMz1OyUkrMq1Sq1VFKy8wpSS0CS5UUJaakxiMJIDETk5PzS_NKQMzMvIJSIEPJzz_E09PPMcRV2cjU0ECpFgQAsx27a2oAAAA",
- "total_on_site": 23,
+ "total_on_site": 28,
  "complete_view": true,
  "listings": {
   "0e9555e21a2c90344ffa5024f1c61a41c4b3ab5fe186e55589b917af913451e6": {
@@ -327,6 +327,76 @@
    "listed_at": "2026-12-21T02:12:50Z",
    "tab": "Gear Store",
    "first_seen": "2026-12-21T07:56:55+00:00"
+  },
+  "3793acc49ee4e1ae52c47e2820e2c01888aeae22db1e46c68163fcbb55ee1b2e": {
+   "name": "Gloom Clasp",
+   "base": "Lapis Amulet",
+   "rarity": "Rare",
+   "ilvl": 81,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9CYXNldHlwZXMvTGFwaXNBbXVsZXQiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/572eeaf30b/LapisAmulet.png",
+   "price_amount": 1,
+   "price_currency": "divine",
+   "price_text": "1 Divine",
+   "listed_at": "2026-12-22T12:29:19Z",
+   "tab": "Gear Store",
+   "first_seen": "2026-12-22T14:55:10+00:00"
+  },
+  "48cfef475a3890d5cb0bc25bffdff51064775fa1bed4104f7ec6f753f3a98b4c": {
+   "name": "Fate Ward",
+   "base": "Leyline Focus",
+   "rarity": "Rare",
+   "ilvl": 82,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvT2ZmaGFuZC9Gb2NpL0Jhc2V0eXBlcy9Gb2N1czA2IiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/a7c172ac69/Focus06.png",
+   "price_amount": 2,
+   "price_currency": "divine",
+   "price_text": "2 Divine",
+   "listed_at": "2026-12-22T12:44:18Z",
+   "tab": "Gear Store",
+   "first_seen": "2026-12-22T14:55:10+00:00"
+  },
+  "613a13b4b4e287138456bd7299cfaaeba6b3de90da28eb0c166fd2f53079cdd4": {
+   "name": "Armageddon Circle",
+   "base": "Prismatic Ring",
+   "rarity": "Rare",
+   "ilvl": 79,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1ByaXNtYXRpY1JpbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a9bd534c46/PrismaticRing.png",
+   "price_amount": 4,
+   "price_currency": "divine",
+   "price_text": "4 Divine",
+   "listed_at": "2026-12-22T12:29:19Z",
+   "tab": "Gear Store",
+   "first_seen": "2026-12-22T14:55:10+00:00"
+  },
+  "fdd0fb5ddf97dae20bdfae09539000d42448b0afa0accc1ec171c0fdb1d81acc": {
+   "name": "Blood Caress",
+   "base": "Vaal Gloves",
+   "rarity": "Rare",
+   "ilvl": 81,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9HbG92ZXMvQmFzZXR5cGVzL0dsb3Zlc0ludDA1IiwidyI6MiwiaCI6Miwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/b273510d40/GlovesInt05.png",
+   "price_amount": 10,
+   "price_currency": "divine",
+   "price_text": "10 Divine",
+   "listed_at": "2026-12-22T14:26:46Z",
+   "tab": "Gear Store",
+   "first_seen": "2026-12-22T14:55:10+00:00"
+  },
+  "4c8dd84a9f7705e3e3bfdcbd0088bc9a5d2079da5bb2db8d57a9463c0d58e866": {
+   "name": "Sorrow Spiral",
+   "base": "Prismatic Ring",
+   "rarity": "Rare",
+   "ilvl": 82,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1ByaXNtYXRpY1JpbmciLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a9bd534c46/PrismaticRing.png",
+   "price_amount": 30,
+   "price_currency": "divine",
+   "price_text": "30 Divine",
+   "listed_at": "2026-12-22T12:29:19Z",
+   "tab": "Gear Store",
+   "first_seen": "2026-12-22T14:55:10+00:00"
   }
  },
  "sold": [
@@ -451,9 +521,9 @@
    "sold_at": "2026-12-19T12:48:13+00:00"
   }
  ],
- "last_check": "2026-12-22T06:58:31+00:00",
+ "last_check": "2026-12-22T14:55:10+00:00",
  "last_error": null,
- "saved_at": "2026-12-22T06:58:31+00:00",
+ "saved_at": "2026-12-22T14:55:10+00:00",
  "currency": {
   "wisdom": {
    "name": "Scroll of Wisdom",
@@ -3046,6 +3116,6 @@
  },
  "currency_at": "2026-12-21T17:49:30+00:00",
  "last_error_at": "2026-12-20T08:40:28+00:00",
- "league_at": "2026-12-22T06:58:25+00:00",
+ "league_at": "2026-12-22T14:55:03+00:00",
  "paused_until": null
 }
