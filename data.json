@@ -1,9 +1,9 @@
 {
- "full_refresh_at": "2026-12-23T07:22:40+00:00",
+ "full_refresh_at": "2026-12-23T15:07:30+00:00",
  "account": "NOTIINATE#2510",
  "league": "Conquerors of Wraeclast",
  "trade_link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6tWKi5JLCktVrKqVsovKMnMz1OyUkrMq1Sq1VFKy8wpSS0CS5UUJaakxiMJIDETk5PzS_NKQMzMvIJSIEPJzz_E09PPMcRV2cjU0ECpFgQAsx27a2oAAAA",
- "total_on_site": 52,
+ "total_on_site": 46,
  "complete_view": true,
  "listings": {
   "bc758ef8e1e1a9023814f91febe29902a94c182b49c647f61f94d23ec01e609d": {
@@ -328,34 +328,6 @@
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-23T01:12:42+00:00"
   },
-  "d27c2ec24898b588df9f38bd9101fb8f19239e8491503b75b80665e0fbf6fa68": {
-   "name": "Legendary Secrets",
-   "base": "Ritual Tablet",
-   "rarity": "Rare",
-   "ilvl": 80,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRSaXR1YWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/23c5248469/PrecursorTabletRitual.png",
-   "price_amount": 4,
-   "price_currency": "chaos",
-   "price_text": "4 Chaos",
-   "listed_at": "2026-12-23T01:12:02Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-23T01:12:42+00:00"
-  },
-  "72fc7ed414a87a8159e4bea87856f8ec41e16cc0a273fa53abfc28dee204df9c": {
-   "name": "Mythical Command",
-   "base": "Ritual Tablet",
-   "rarity": "Rare",
-   "ilvl": 80,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRSaXR1YWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/23c5248469/PrecursorTabletRitual.png",
-   "price_amount": 4,
-   "price_currency": "chaos",
-   "price_text": "4 Chaos",
-   "listed_at": "2026-12-23T01:11:46Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-23T01:12:42+00:00"
-  },
   "fb79737748196b099265d40206f7ce9ecde23015e85dc9c17114f82b08b18ebe": {
    "name": "Celestial Writ",
    "base": "Abyss Tablet",
@@ -552,53 +524,11 @@
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-23T07:22:40+00:00"
   },
-  "94b4720d05c26ec96ce2f09d708321ef2adfeb01cae5297f5710c61d757e4bc6": {
-   "name": "Interdimensional Apex",
-   "base": "Temple Tablet",
-   "rarity": "Rare",
-   "ilvl": 79,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRJbmN1cnNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9beb68ac5d/PrecursorTabletIncursion.png",
-   "price_amount": 1,
-   "price_currency": "chaos",
-   "price_text": "1 Chaos",
-   "listed_at": "2026-12-23T01:15:30Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-23T07:22:40+00:00"
-  },
   "47991cfbac991508b01db6cf7b3ec8deb1957439f3f579e2538504c28388461c": {
    "name": "Mythic Judgment",
    "base": "Temple Tablet",
    "rarity": "Rare",
    "ilvl": 80,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRJbmN1cnNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9beb68ac5d/PrecursorTabletIncursion.png",
-   "price_amount": 1,
-   "price_currency": "chaos",
-   "price_text": "1 Chaos",
-   "listed_at": "2026-12-23T01:15:30Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-23T07:22:40+00:00"
-  },
-  "83d2928b3562e8b4b8f0c32f2e01b365ed3aa23eeeebe1bfff29911625c5208d": {
-   "name": "Celestial Design",
-   "base": "Temple Tablet",
-   "rarity": "Rare",
-   "ilvl": 79,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRJbmN1cnNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9beb68ac5d/PrecursorTabletIncursion.png",
-   "price_amount": 1,
-   "price_currency": "chaos",
-   "price_text": "1 Chaos",
-   "listed_at": "2026-12-23T01:15:30Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-23T07:22:40+00:00"
-  },
-  "143d17d1b8e38ee274ff5fe8edb25bcb1f0ae16ecb188977065266218000119c": {
-   "name": "Godless Inscription",
-   "base": "Temple Tablet",
-   "rarity": "Rare",
-   "ilvl": 79,
    "stack": null,
    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRJbmN1cnNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9beb68ac5d/PrecursorTabletIncursion.png",
    "price_amount": 1,
@@ -664,20 +594,6 @@
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-23T07:22:40+00:00"
   },
-  "3ab6efd1e4bfd2b7e78a8986a6e2ad630f4ec29d1714d492f501c58810e5805e": {
-   "name": "Eerie Law",
-   "base": "Ritual Tablet",
-   "rarity": "Rare",
-   "ilvl": 80,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRSaXR1YWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/23c5248469/PrecursorTabletRitual.png",
-   "price_amount": 4,
-   "price_currency": "chaos",
-   "price_text": "4 Chaos",
-   "listed_at": "2026-12-23T01:13:14Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-23T07:22:40+00:00"
-  },
   "8a220cf66bba11c4df40bf173a3b64508af2c44d5696aa9e33ee5808476e03d7": {
    "name": "Transcendental Incitement",
    "base": "Ritual Tablet",
@@ -736,6 +652,96 @@
   }
  },
  "sold": [
+  {
+   "name": "Eerie Law",
+   "base": "Ritual Tablet",
+   "rarity": "Rare",
+   "ilvl": 80,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRSaXR1YWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/23c5248469/PrecursorTabletRitual.png",
+   "price_amount": 4,
+   "price_currency": "chaos",
+   "price_text": "4 Chaos",
+   "listed_at": "2026-12-23T01:13:14Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-23T07:22:40+00:00",
+   "sold_at": "2026-12-23T15:07:30+00:00"
+  },
+  {
+   "name": "Godless Inscription",
+   "base": "Temple Tablet",
+   "rarity": "Rare",
+   "ilvl": 79,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRJbmN1cnNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9beb68ac5d/PrecursorTabletIncursion.png",
+   "price_amount": 1,
+   "price_currency": "chaos",
+   "price_text": "1 Chaos",
+   "listed_at": "2026-12-23T01:15:30Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-23T07:22:40+00:00",
+   "sold_at": "2026-12-23T15:07:30+00:00"
+  },
+  {
+   "name": "Celestial Design",
+   "base": "Temple Tablet",
+   "rarity": "Rare",
+   "ilvl": 79,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRJbmN1cnNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9beb68ac5d/PrecursorTabletIncursion.png",
+   "price_amount": 1,
+   "price_currency": "chaos",
+   "price_text": "1 Chaos",
+   "listed_at": "2026-12-23T01:15:30Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-23T07:22:40+00:00",
+   "sold_at": "2026-12-23T15:07:30+00:00"
+  },
+  {
+   "name": "Interdimensional Apex",
+   "base": "Temple Tablet",
+   "rarity": "Rare",
+   "ilvl": 79,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRJbmN1cnNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9beb68ac5d/PrecursorTabletIncursion.png",
+   "price_amount": 1,
+   "price_currency": "chaos",
+   "price_text": "1 Chaos",
+   "listed_at": "2026-12-23T01:15:30Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-23T07:22:40+00:00",
+   "sold_at": "2026-12-23T15:07:30+00:00"
+  },
+  {
+   "name": "Mythical Command",
+   "base": "Ritual Tablet",
+   "rarity": "Rare",
+   "ilvl": 80,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRSaXR1YWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/23c5248469/PrecursorTabletRitual.png",
+   "price_amount": 4,
+   "price_currency": "chaos",
+   "price_text": "4 Chaos",
+   "listed_at": "2026-12-23T01:11:46Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-23T01:12:42+00:00",
+   "sold_at": "2026-12-23T15:07:30+00:00"
+  },
+  {
+   "name": "Legendary Secrets",
+   "base": "Ritual Tablet",
+   "rarity": "Rare",
+   "ilvl": 80,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRSaXR1YWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/23c5248469/PrecursorTabletRitual.png",
+   "price_amount": 4,
+   "price_currency": "chaos",
+   "price_text": "4 Chaos",
+   "listed_at": "2026-12-23T01:12:02Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-23T01:12:42+00:00",
+   "sold_at": "2026-12-23T15:07:30+00:00"
+  },
   {
    "name": "Ancient Command",
    "base": "Abyss Tablet",
@@ -1007,9 +1013,9 @@
    "sold_at": "2026-12-19T12:48:13+00:00"
   }
  ],
- "last_check": "2026-12-23T07:22:41+00:00",
+ "last_check": "2026-12-23T15:07:30+00:00",
  "last_error": null,
- "saved_at": "2026-12-23T07:22:41+00:00",
+ "saved_at": "2026-12-23T15:07:30+00:00",
  "currency": {
   "wisdom": {
    "name": "Scroll of Wisdom",
@@ -3602,6 +3608,6 @@
  },
  "currency_at": "2026-12-22T20:45:45+00:00",
  "last_error_at": "2026-12-20T08:40:28+00:00",
- "league_at": "2026-12-23T07:22:28+00:00",
+ "league_at": "2026-12-23T15:07:20+00:00",
  "paused_until": null
 }
