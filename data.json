@@ -1,9 +1,9 @@
 {
- "full_refresh_at": "2026-12-24T07:18:55+00:00",
+ "full_refresh_at": "2026-12-24T15:02:04+00:00",
  "account": "NOTIINATE#2510",
  "league": "Conquerors of Wraeclast",
  "trade_link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6tWKi5JLCktVrKqVsovKMnMz1OyUkrMq1Sq1VFKy8wpSS0CS5UUJaakxiMJIDETk5PzS_NKQMzMvIJSIEPJzz_E09PPMcRV2cjU0ECpFgQAsx27a2oAAAA",
- "total_on_site": 39,
+ "total_on_site": 37,
  "complete_view": true,
  "listings": {
   "bc758ef8e1e1a9023814f91febe29902a94c182b49c647f61f94d23ec01e609d": {
@@ -384,20 +384,6 @@
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-23T01:12:42+00:00"
   },
-  "3a758c3251a22d863d47f6ee3acda33dbadf32c46ea6dc0dfe81acc54203c8b3": {
-   "name": "Godless Salvation",
-   "base": "Abyss Tablet",
-   "rarity": "Rare",
-   "ilvl": 80,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRBYnlzcyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/478e9f6ae2/PrecursorTabletAbyss.png",
-   "price_amount": 12,
-   "price_currency": "chaos",
-   "price_text": "12 Chaos",
-   "listed_at": "2026-12-23T01:17:54Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-23T01:12:42+00:00"
-  },
   "b287e5e68856ab18ad5fc4356355e01953517e0f6380e869ef944f6e68c593be": {
    "name": "Mythic Inscription",
    "base": "Abyss Tablet",
@@ -453,20 +439,6 @@
    "listed_at": "2026-12-23T00:54:36Z",
    "tab": "Gear Store",
    "first_seen": "2026-12-23T01:12:42+00:00"
-  },
-  "17d005a89bdd865bf510e1fe419ad427c9ea94d6d70363dbf5b1f4609b6cfca6": {
-   "name": "Godless Secrets",
-   "base": "Temple Tablet",
-   "rarity": "Rare",
-   "ilvl": 80,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRJbmN1cnNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9beb68ac5d/PrecursorTabletIncursion.png",
-   "price_amount": 1,
-   "price_currency": "chaos",
-   "price_text": "1 Chaos",
-   "listed_at": "2026-12-23T01:15:30Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-23T07:22:40+00:00"
   },
   "c5633a45fa286aaf311deeb7371bd87fc73c175779c100ce25b2fb18285313e5": {
    "name": "Cyclopean Mandate",
@@ -554,6 +526,36 @@
   }
  },
  "sold": [
+  {
+   "name": "Godless Secrets",
+   "base": "Temple Tablet",
+   "rarity": "Rare",
+   "ilvl": 80,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRJbmN1cnNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9beb68ac5d/PrecursorTabletIncursion.png",
+   "price_amount": 1,
+   "price_currency": "chaos",
+   "price_text": "1 Chaos",
+   "listed_at": "2026-12-23T01:15:30Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-23T07:22:40+00:00",
+   "sold_at": "2026-12-24T15:02:04+00:00"
+  },
+  {
+   "name": "Godless Salvation",
+   "base": "Abyss Tablet",
+   "rarity": "Rare",
+   "ilvl": 80,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRBYnlzcyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/478e9f6ae2/PrecursorTabletAbyss.png",
+   "price_amount": 12,
+   "price_currency": "chaos",
+   "price_text": "12 Chaos",
+   "listed_at": "2026-12-23T01:17:54Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-23T01:12:42+00:00",
+   "sold_at": "2026-12-24T15:02:04+00:00"
+  },
   {
    "name": "Mythical Invocation",
    "base": "Abyss Tablet",
@@ -1050,9 +1052,9 @@
    "sold_at": "2026-12-19T12:48:13+00:00"
   }
  ],
- "last_check": "2026-12-24T07:18:56+00:00",
+ "last_check": "2026-12-24T15:02:06+00:00",
  "last_error": null,
- "saved_at": "2026-12-24T07:18:56+00:00",
+ "saved_at": "2026-12-24T15:02:06+00:00",
  "currency": {
   "wisdom": {
    "name": "Scroll of Wisdom",
@@ -3685,6 +3687,6 @@
  },
  "currency_at": "2026-12-24T00:57:08+00:00",
  "last_error_at": "2026-12-20T08:40:28+00:00",
- "league_at": "2026-12-24T07:18:46+00:00",
+ "league_at": "2026-12-24T15:01:56+00:00",
  "paused_until": null
 }
