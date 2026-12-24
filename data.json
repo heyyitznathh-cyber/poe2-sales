@@ -1,9 +1,9 @@
 {
- "full_refresh_at": "2026-12-24T00:57:18+00:00",
+ "full_refresh_at": "2026-12-24T07:18:55+00:00",
  "account": "NOTIINATE#2510",
  "league": "Conquerors of Wraeclast",
  "trade_link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6tWKi5JLCktVrKqVsovKMnMz1OyUkrMq1Sq1VFKy8wpSS0CS5UUJaakxiMJIDETk5PzS_NKQMzMvIJSIEPJzz_E09PPMcRV2cjU0ECpFgQAsx27a2oAAAA",
- "total_on_site": 42,
+ "total_on_site": 39,
  "complete_view": true,
  "listings": {
   "bc758ef8e1e1a9023814f91febe29902a94c182b49c647f61f94d23ec01e609d": {
@@ -300,20 +300,6 @@
    "tab": "Gear Store",
    "first_seen": "2026-12-22T20:45:51+00:00"
   },
-  "023b3ba939e7ffa3a4d59015b9f1ea3342f45ea52684aa9fb764c539ed626f76": {
-   "name": "Voidtouched Salvation",
-   "base": "Abyss Tablet",
-   "rarity": "Rare",
-   "ilvl": 81,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRBYnlzcyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/478e9f6ae2/PrecursorTabletAbyss.png",
-   "price_amount": 4,
-   "price_currency": "chaos",
-   "price_text": "4 Chaos",
-   "listed_at": "2026-12-23T01:18:11Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-23T01:12:42+00:00"
-  },
   "aabb966401318ffe3a7933895d4db0f41b9b503e828bb01ffc6834be6dfdaf46": {
    "name": "Phoenix Instigation",
    "base": "Ritual Tablet",
@@ -325,34 +311,6 @@
    "price_currency": "chaos",
    "price_text": "4 Chaos",
    "listed_at": "2026-12-23T01:12:07Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-23T01:12:42+00:00"
-  },
-  "fb79737748196b099265d40206f7ce9ecde23015e85dc9c17114f82b08b18ebe": {
-   "name": "Celestial Writ",
-   "base": "Abyss Tablet",
-   "rarity": "Rare",
-   "ilvl": 80,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRBYnlzcyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/478e9f6ae2/PrecursorTabletAbyss.png",
-   "price_amount": 4,
-   "price_currency": "chaos",
-   "price_text": "4 Chaos",
-   "listed_at": "2026-12-23T01:16:11Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-23T01:12:42+00:00"
-  },
-  "fb9e992f63b67d20360af5425aab1f7d00dfe4ebb1f8d30a4ec4957ca4ff8570": {
-   "name": "Mythical Invocation",
-   "base": "Abyss Tablet",
-   "rarity": "Rare",
-   "ilvl": 66,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRBYnlzcyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/478e9f6ae2/PrecursorTabletAbyss.png",
-   "price_amount": 5,
-   "price_currency": "chaos",
-   "price_text": "5 Chaos",
-   "listed_at": "2026-12-23T01:18:35Z",
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-23T01:12:42+00:00"
   },
@@ -596,6 +554,51 @@
   }
  },
  "sold": [
+  {
+   "name": "Mythical Invocation",
+   "base": "Abyss Tablet",
+   "rarity": "Rare",
+   "ilvl": 66,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRBYnlzcyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/478e9f6ae2/PrecursorTabletAbyss.png",
+   "price_amount": 5,
+   "price_currency": "chaos",
+   "price_text": "5 Chaos",
+   "listed_at": "2026-12-23T01:18:35Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-23T01:12:42+00:00",
+   "sold_at": "2026-12-24T07:18:55+00:00"
+  },
+  {
+   "name": "Celestial Writ",
+   "base": "Abyss Tablet",
+   "rarity": "Rare",
+   "ilvl": 80,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRBYnlzcyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/478e9f6ae2/PrecursorTabletAbyss.png",
+   "price_amount": 4,
+   "price_currency": "chaos",
+   "price_text": "4 Chaos",
+   "listed_at": "2026-12-23T01:16:11Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-23T01:12:42+00:00",
+   "sold_at": "2026-12-24T07:18:55+00:00"
+  },
+  {
+   "name": "Voidtouched Salvation",
+   "base": "Abyss Tablet",
+   "rarity": "Rare",
+   "ilvl": 81,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRBYnlzcyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/478e9f6ae2/PrecursorTabletAbyss.png",
+   "price_amount": 4,
+   "price_currency": "chaos",
+   "price_text": "4 Chaos",
+   "listed_at": "2026-12-23T01:18:11Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-23T01:12:42+00:00",
+   "sold_at": "2026-12-24T07:18:55+00:00"
+  },
   {
    "name": "Phoenix Rite",
    "base": "Ritual Tablet",
@@ -1047,9 +1050,9 @@
    "sold_at": "2026-12-19T12:48:13+00:00"
   }
  ],
- "last_check": "2026-12-24T00:57:18+00:00",
+ "last_check": "2026-12-24T07:18:56+00:00",
  "last_error": null,
- "saved_at": "2026-12-24T00:57:18+00:00",
+ "saved_at": "2026-12-24T07:18:56+00:00",
  "currency": {
   "wisdom": {
    "name": "Scroll of Wisdom",
@@ -3682,6 +3685,6 @@
  },
  "currency_at": "2026-12-24T00:57:08+00:00",
  "last_error_at": "2026-12-20T08:40:28+00:00",
- "league_at": "2026-12-24T00:57:08+00:00",
+ "league_at": "2026-12-24T07:18:46+00:00",
  "paused_until": null
 }
