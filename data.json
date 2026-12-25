@@ -1,5 +1,5 @@
 {
- "full_refresh_at": "2026-12-25T07:34:04+00:00",
+ "full_refresh_at": "2026-12-25T15:15:26+00:00",
  "account": "NOTIINATE#2510",
  "league": "Conquerors of Wraeclast",
  "trade_link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6tWKi5JLCktVrKqVsovKMnMz1OyUkrMq1Sq1VFKy8wpSS0CS5UUJaakxiMJIDETk5PzS_NKQMzMvIJSIEPJzz_E09PPMcRV2cjU0ECpFgQAsx27a2oAAAA",
@@ -296,7 +296,7 @@
    "price_amount": 4,
    "price_currency": "chaos",
    "price_text": "4 Chaos",
-   "listed_at": "2026-12-23T01:12:07Z",
+   "listed_at": "2026-12-25T07:37:27Z",
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-23T01:12:42+00:00"
   },
@@ -517,10 +517,10 @@
    "ilvl": 81,
    "stack": null,
    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL0Jhc2V0eXBlcy8ySEdyZWF0U3dvcmQxMiIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5ab966f48a/2HGreatSword12.png",
-   "price_amount": 3,
+   "price_amount": 2,
    "price_currency": "divine",
-   "price_text": "3 Divine",
-   "listed_at": "2026-12-25T02:06:28Z",
+   "price_text": "2 Divine",
+   "listed_at": "2026-12-25T14:09:59Z",
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-25T07:34:04+00:00"
   },
@@ -531,10 +531,10 @@
    "ilvl": 80,
    "stack": null,
    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9CYXNldHlwZXMvQm9keVN0ckRleDEzIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/990b421771/BodyStrDex13.png",
-   "price_amount": 8,
+   "price_amount": 5,
    "price_currency": "divine",
-   "price_text": "8 Divine",
-   "listed_at": "2026-12-25T02:06:28Z",
+   "price_text": "5 Divine",
+   "listed_at": "2026-12-25T14:09:59Z",
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-25T07:34:04+00:00"
   },
@@ -545,10 +545,10 @@
    "ilvl": 70,
    "stack": null,
    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9CYXNldHlwZXMvQm9vdHNTdHJEZXgwNSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/90e1bebf52/BootsStrDex05.png",
-   "price_amount": 20,
+   "price_amount": 8,
    "price_currency": "divine",
-   "price_text": "20 Divine",
-   "listed_at": "2026-12-25T02:06:28Z",
+   "price_text": "8 Divine",
+   "listed_at": "2026-12-25T14:09:59Z",
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-25T07:34:04+00:00"
   },
@@ -559,10 +559,10 @@
    "ilvl": 81,
    "stack": null,
    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL0Jhc2V0eXBlcy8ySFN3b3JkMTQiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/f8fffc443c/2HSword14.png",
-   "price_amount": 70,
+   "price_amount": 50,
    "price_currency": "divine",
-   "price_text": "70 Divine",
-   "listed_at": "2026-12-25T02:06:28Z",
+   "price_text": "50 Divine",
+   "listed_at": "2026-12-25T14:09:59Z",
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-25T07:34:04+00:00"
   }
@@ -1109,9 +1109,9 @@
    "sold_at": "2026-12-19T12:48:13+00:00"
   }
  ],
- "last_check": "2026-12-25T07:34:04+00:00",
+ "last_check": "2026-12-25T15:15:26+00:00",
  "last_error": null,
- "saved_at": "2026-12-25T07:34:04+00:00",
+ "saved_at": "2026-12-25T15:15:26+00:00",
  "currency": {
   "wisdom": {
    "name": "Scroll of Wisdom",
@@ -3744,6 +3744,6 @@
  },
  "currency_at": "2026-12-25T07:33:56+00:00",
  "last_error_at": "2026-12-20T08:40:28+00:00",
- "league_at": "2026-12-25T07:33:56+00:00",
+ "league_at": "2026-12-25T15:15:17+00:00",
  "paused_until": null
 }
