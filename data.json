@@ -1,9 +1,9 @@
 {
- "full_refresh_at": "2026-12-25T00:52:58+00:00",
+ "full_refresh_at": "2026-12-25T07:34:04+00:00",
  "account": "NOTIINATE#2510",
  "league": "Conquerors of Wraeclast",
  "trade_link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6tWKi5JLCktVrKqVsovKMnMz1OyUkrMq1Sq1VFKy8wpSS0CS5UUJaakxiMJIDETk5PzS_NKQMzMvIJSIEPJzz_E09PPMcRV2cjU0ECpFgQAsx27a2oAAAA",
- "total_on_site": 36,
+ "total_on_site": 40,
  "complete_view": true,
  "listings": {
   "bc758ef8e1e1a9023814f91febe29902a94c182b49c647f61f94d23ec01e609d": {
@@ -509,6 +509,62 @@
    "listed_at": "2026-12-23T18:57:33Z",
    "tab": "Gear Store",
    "first_seen": "2026-12-23T20:45:00+00:00"
+  },
+  "862b275891ea6c55b3c8b3df62cb02a68cb125ef1732eb2be7b5991a57bb1a5c": {
+   "name": "Pandemonium Bite",
+   "base": "Greatsword",
+   "rarity": "Rare",
+   "ilvl": 81,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL0Jhc2V0eXBlcy8ySEdyZWF0U3dvcmQxMiIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/5ab966f48a/2HGreatSword12.png",
+   "price_amount": 3,
+   "price_currency": "divine",
+   "price_text": "3 Divine",
+   "listed_at": "2026-12-25T02:06:28Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-25T07:34:04+00:00"
+  },
+  "653abd4fc10dbbe0d4cbb51e3f603b060ab7d8c4b5d9e00f5bb5fc085027c683": {
+   "name": "Rage Pelt",
+   "base": "Overclad Armour",
+   "rarity": "Rare",
+   "ilvl": 80,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9CYXNldHlwZXMvQm9keVN0ckRleDEzIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/990b421771/BodyStrDex13.png",
+   "price_amount": 8,
+   "price_currency": "divine",
+   "price_text": "8 Divine",
+   "listed_at": "2026-12-25T02:06:28Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-25T07:34:04+00:00"
+  },
+  "36f2e66a14037becffa07a8613ccc578ee8bc730dad80f7222caaa72a7c2be53": {
+   "name": "Vengeance Spur",
+   "base": "Flexile Sabatons",
+   "rarity": "Rare",
+   "ilvl": 70,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9CYXNldHlwZXMvQm9vdHNTdHJEZXgwNSIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/90e1bebf52/BootsStrDex05.png",
+   "price_amount": 20,
+   "price_currency": "divine",
+   "price_text": "20 Divine",
+   "listed_at": "2026-12-25T02:06:28Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-25T07:34:04+00:00"
+  },
+  "ae5149ff6fb26150ea9e4baa0538a4f8bbe0ffea3616d81f7e4dfe66bf938609": {
+   "name": "Sol Needle",
+   "base": "Holy Longsword",
+   "rarity": "Rare",
+   "ilvl": 81,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Ud29IYW5kU3dvcmRzL0Jhc2V0eXBlcy8ySFN3b3JkMTQiLCJ3IjoyLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/f8fffc443c/2HSword14.png",
+   "price_amount": 70,
+   "price_currency": "divine",
+   "price_text": "70 Divine",
+   "listed_at": "2026-12-25T02:06:28Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-25T07:34:04+00:00"
   }
  },
  "sold": [
@@ -1053,9 +1109,9 @@
    "sold_at": "2026-12-19T12:48:13+00:00"
   }
  ],
- "last_check": "2026-12-25T00:52:58+00:00",
+ "last_check": "2026-12-25T07:34:04+00:00",
  "last_error": null,
- "saved_at": "2026-12-25T00:52:58+00:00",
+ "saved_at": "2026-12-25T07:34:04+00:00",
  "currency": {
   "wisdom": {
    "name": "Scroll of Wisdom",
@@ -3686,8 +3742,8 @@
    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbmRnYW1lTWFwcy9FbmRnYW1lTWFwMTYiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/71ae1577e7/EndgameMap16.png"
   }
  },
- "currency_at": "2026-12-24T00:57:08+00:00",
+ "currency_at": "2026-12-25T07:33:56+00:00",
  "last_error_at": "2026-12-20T08:40:28+00:00",
- "league_at": "2026-12-25T00:52:50+00:00",
+ "league_at": "2026-12-25T07:33:56+00:00",
  "paused_until": null
 }
