@@ -1,9 +1,9 @@
 {
- "full_refresh_at": "2026-12-26T07:20:19+00:00",
+ "full_refresh_at": "2026-12-26T14:25:03+00:00",
  "account": "NOTIINATE#2510",
  "league": "Conquerors of Wraeclast",
  "trade_link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6tWKi5JLCktVrKqVsovKMnMz1OyUkrMq1Sq1VFKy8wpSS0CS5UUJaakxiMJIDETk5PzS_NKQMzMvIJSIEPJzz_E09PPMcRV2cjU0ECpFgQAsx27a2oAAAA",
- "total_on_site": 35,
+ "total_on_site": 32,
  "complete_view": true,
  "listings": {
   "bc758ef8e1e1a9023814f91febe29902a94c182b49c647f61f94d23ec01e609d": {
@@ -286,20 +286,6 @@
    "tab": "Gear Store",
    "first_seen": "2026-12-22T20:45:51+00:00"
   },
-  "aabb966401318ffe3a7933895d4db0f41b9b503e828bb01ffc6834be6dfdaf46": {
-   "name": "Phoenix Instigation",
-   "base": "Ritual Tablet",
-   "rarity": "Rare",
-   "ilvl": 80,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRSaXR1YWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/23c5248469/PrecursorTabletRitual.png",
-   "price_amount": 4,
-   "price_currency": "chaos",
-   "price_text": "4 Chaos",
-   "listed_at": "2026-12-25T07:37:27Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-23T01:12:42+00:00"
-  },
   "c62d3aa9267f18d1b8ab2478ae1f07f5fa0ae70cef1c296efaa9a7fc287619b1": {
    "name": "Cosmic Anthem",
    "base": "Breach Tablet",
@@ -325,20 +311,6 @@
    "price_currency": "chaos",
    "price_text": "8 Chaos",
    "listed_at": "2026-12-23T01:18:35Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-23T01:12:42+00:00"
-  },
-  "b287e5e68856ab18ad5fc4356355e01953517e0f6380e869ef944f6e68c593be": {
-   "name": "Mythic Inscription",
-   "base": "Abyss Tablet",
-   "rarity": "Rare",
-   "ilvl": 81,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRBYnlzcyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/478e9f6ae2/PrecursorTabletAbyss.png",
-   "price_amount": 20,
-   "price_currency": "chaos",
-   "price_text": "20 Chaos",
-   "listed_at": "2026-12-23T01:18:49Z",
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-23T01:12:42+00:00"
   },
@@ -481,8 +453,10 @@
    "listed_at": "2026-12-25T18:14:58Z",
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-25T20:47:48+00:00"
-  },
-  "717e8cfbc970ee294f18e5a49bba7920df7e01e78b213947f6bad83576855044": {
+  }
+ },
+ "sold": [
+  {
    "name": "Behemoth Wing",
    "base": "Warmonger Bow",
    "rarity": "Rare",
@@ -494,10 +468,39 @@
    "price_text": "27 Divine",
    "listed_at": "2026-12-26T07:10:04Z",
    "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-26T01:01:39+00:00"
-  }
- },
- "sold": [
+   "first_seen": "2026-12-26T01:01:39+00:00",
+   "sold_at": "2026-12-26T14:25:03+00:00"
+  },
+  {
+   "name": "Mythic Inscription",
+   "base": "Abyss Tablet",
+   "rarity": "Rare",
+   "ilvl": 81,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRBYnlzcyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/478e9f6ae2/PrecursorTabletAbyss.png",
+   "price_amount": 20,
+   "price_currency": "chaos",
+   "price_text": "20 Chaos",
+   "listed_at": "2026-12-23T01:18:49Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-23T01:12:42+00:00",
+   "sold_at": "2026-12-26T14:25:03+00:00"
+  },
+  {
+   "name": "Phoenix Instigation",
+   "base": "Ritual Tablet",
+   "rarity": "Rare",
+   "ilvl": 80,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRSaXR1YWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/23c5248469/PrecursorTabletRitual.png",
+   "price_amount": 4,
+   "price_currency": "chaos",
+   "price_text": "4 Chaos",
+   "listed_at": "2026-12-25T07:37:27Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-23T01:12:42+00:00",
+   "sold_at": "2026-12-26T14:25:03+00:00"
+  },
   {
    "name": "Godless Judgment",
    "base": "Temple Tablet",
@@ -1144,9 +1147,9 @@
    "sold_at": "2026-12-19T12:48:13+00:00"
   }
  ],
- "last_check": "2026-12-26T07:20:19+00:00",
+ "last_check": "2026-12-26T14:25:05+00:00",
  "last_error": null,
- "saved_at": "2026-12-26T07:20:19+00:00",
+ "saved_at": "2026-12-26T14:25:05+00:00",
  "currency": {
   "wisdom": {
    "name": "Scroll of Wisdom",
@@ -3777,8 +3780,8 @@
    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvTWFwcy9FbmRnYW1lTWFwcy9FbmRnYW1lTWFwMTYiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/71ae1577e7/EndgameMap16.png"
   }
  },
- "currency_at": "2026-12-25T07:33:56+00:00",
+ "currency_at": "2026-12-26T14:24:55+00:00",
  "last_error_at": "2026-12-20T08:40:28+00:00",
- "league_at": "2026-12-26T07:20:11+00:00",
+ "league_at": "2026-12-26T14:24:55+00:00",
  "paused_until": null
 }
