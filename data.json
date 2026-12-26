@@ -1,9 +1,9 @@
 {
- "full_refresh_at": "2026-12-25T20:47:48+00:00",
+ "full_refresh_at": "2026-12-26T01:01:39+00:00",
  "account": "NOTIINATE#2510",
  "league": "Conquerors of Wraeclast",
  "trade_link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6tWKi5JLCktVrKqVsovKMnMz1OyUkrMq1Sq1VFKy8wpSS0CS5UUJaakxiMJIDETk5PzS_NKQMzMvIJSIEPJzz_E09PPMcRV2cjU0ECpFgQAsx27a2oAAAA",
- "total_on_site": 36,
+ "total_on_site": 35,
  "complete_view": true,
  "listings": {
   "bc758ef8e1e1a9023814f91febe29902a94c182b49c647f61f94d23ec01e609d": {
@@ -384,34 +384,6 @@
    "tab": "Gear Store",
    "first_seen": "2026-12-23T01:12:42+00:00"
   },
-  "0d2226aee3166f1fff63741d33b0cabdda89807c128fe23e2b6a20f69b06853c": {
-   "name": "Otherworldly Liturgy",
-   "base": "Temple Tablet",
-   "rarity": "Rare",
-   "ilvl": 80,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRJbmN1cnNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9beb68ac5d/PrecursorTabletIncursion.png",
-   "price_amount": 3,
-   "price_currency": "chaos",
-   "price_text": "3 Chaos",
-   "listed_at": "2026-12-23T01:15:30Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-23T07:22:40+00:00"
-  },
-  "cb3f2daf118e9bc4a3acf1299baab01b255aafc839397de50c6b1aa6b0f312d4": {
-   "name": "Godless Judgment",
-   "base": "Temple Tablet",
-   "rarity": "Rare",
-   "ilvl": 80,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRJbmN1cnNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9beb68ac5d/PrecursorTabletIncursion.png",
-   "price_amount": 7,
-   "price_currency": "chaos",
-   "price_text": "7 Chaos",
-   "listed_at": "2026-12-23T01:15:35Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-23T07:22:40+00:00"
-  },
   "1ce9d70783fe6903acc5c113a7a2e2203c3a6ab1a5c0f35673ac87fa826e36fa": {
    "name": "Kraken Pace",
    "base": "Vaal Greaves",
@@ -509,9 +481,53 @@
    "listed_at": "2026-12-25T18:14:58Z",
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-25T20:47:48+00:00"
+  },
+  "717e8cfbc970ee294f18e5a49bba7920df7e01e78b213947f6bad83576855044": {
+   "name": "Behemoth Wing",
+   "base": "Warmonger Bow",
+   "rarity": "Rare",
+   "ilvl": 82,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0Jhc2V0eXBlcy9Cb3cwOCIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/90f84002ea/Bow08.png",
+   "price_amount": 27,
+   "price_currency": "divine",
+   "price_text": "27 Divine",
+   "listed_at": "2026-12-25T23:31:38Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-26T01:01:39+00:00"
   }
  },
  "sold": [
+  {
+   "name": "Godless Judgment",
+   "base": "Temple Tablet",
+   "rarity": "Rare",
+   "ilvl": 80,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRJbmN1cnNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9beb68ac5d/PrecursorTabletIncursion.png",
+   "price_amount": 7,
+   "price_currency": "chaos",
+   "price_text": "7 Chaos",
+   "listed_at": "2026-12-23T01:15:35Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-23T07:22:40+00:00",
+   "sold_at": "2026-12-26T01:01:39+00:00"
+  },
+  {
+   "name": "Otherworldly Liturgy",
+   "base": "Temple Tablet",
+   "rarity": "Rare",
+   "ilvl": 80,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yVGFibGV0cy9QcmVjdXJzb3JUYWJsZXRJbmN1cnNpb24iLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9beb68ac5d/PrecursorTabletIncursion.png",
+   "price_amount": 3,
+   "price_currency": "chaos",
+   "price_text": "3 Chaos",
+   "listed_at": "2026-12-23T01:15:30Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-23T07:22:40+00:00",
+   "sold_at": "2026-12-26T01:01:39+00:00"
+  },
   {
    "name": "Mythic Judgment",
    "base": "Temple Tablet",
@@ -1128,9 +1144,9 @@
    "sold_at": "2026-12-19T12:48:13+00:00"
   }
  ],
- "last_check": "2026-12-25T20:47:51+00:00",
+ "last_check": "2026-12-26T01:01:40+00:00",
  "last_error": null,
- "saved_at": "2026-12-25T20:47:51+00:00",
+ "saved_at": "2026-12-26T01:01:40+00:00",
  "currency": {
   "wisdom": {
    "name": "Scroll of Wisdom",
@@ -3763,6 +3779,6 @@
  },
  "currency_at": "2026-12-25T07:33:56+00:00",
  "last_error_at": "2026-12-20T08:40:28+00:00",
- "league_at": "2026-12-25T15:15:17+00:00",
+ "league_at": "2026-12-26T01:01:30+00:00",
  "paused_until": null
 }
