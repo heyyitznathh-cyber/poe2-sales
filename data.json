@@ -1,9 +1,9 @@
 {
- "full_refresh_at": "2026-12-26T22:49:58+00:00",
+ "full_refresh_at": "2026-12-27T02:24:37+00:00",
  "account": "NOTIINATE#2510",
  "league": "Conquerors of Wraeclast",
  "trade_link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6tWKi5JLCktVrKqVsovKMnMz1OyUkrMq1Sq1VFKy8wpSS0CS5UUJaakxiMJIDETk5PzS_NKQMzMvIJSIEPJzz_E09PPMcRV2cjU0ECpFgQAsx27a2oAAAA",
- "total_on_site": 32,
+ "total_on_site": 37,
  "complete_view": true,
  "listings": {
   "bc758ef8e1e1a9023814f91febe29902a94c182b49c647f61f94d23ec01e609d": {
@@ -447,12 +447,82 @@
    "ilvl": 81,
    "stack": null,
    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9TdGF2ZXMvQmFzZXR5cGVzL1N0YWZmMDYiLCJ3IjoxLCJoIjo0LCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/7df6587cac/Staff06.png",
-   "price_amount": 24,
+   "price_amount": 20,
    "price_currency": "divine",
-   "price_text": "24 Divine",
-   "listed_at": "2026-12-25T18:14:58Z",
+   "price_text": "20 Divine",
+   "listed_at": "2026-12-27T01:18:54Z",
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-25T20:47:48+00:00"
+  },
+  "e0f5d913e4529e88db3a66a6272015aa6baccba75ec10703c18fe679f74d0e5b": {
+   "name": "Oblivion Loop",
+   "base": "Gold Ring",
+   "rarity": "Rare",
+   "ilvl": 81,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL0dvbGRSaW5nIiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/a138f2df65/GoldRing.png",
+   "price_amount": 3,
+   "price_currency": "divine",
+   "price_text": "3 Divine",
+   "listed_at": "2026-12-27T01:18:54Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-27T02:24:37+00:00"
+  },
+  "086af23d3887114d12fc83660920cd5e491394afd75693238a2e841d4c84d139": {
+   "name": "Hate Turn",
+   "base": "Sapphire Ring",
+   "rarity": "Rare",
+   "ilvl": 80,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvUmluZ3MvQmFzZXR5cGVzL1NhcHBoaXJlUmluZyIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/14608c24b1/SapphireRing.png",
+   "price_amount": 6,
+   "price_currency": "divine",
+   "price_text": "6 Divine",
+   "listed_at": "2026-12-27T01:18:54Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-27T02:24:37+00:00"
+  },
+  "f329b2cb85c6020e52a7cf89cca45e01c040a488ff167e7ed5f8de5279ab4b76": {
+   "name": "Entropy Shelter",
+   "base": "Vile Robe",
+   "rarity": "Rare",
+   "ilvl": 81,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9CYXNldHlwZXMvQm9keUludDAzIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/72f888e8c2/BodyInt03.png",
+   "price_amount": 60,
+   "price_currency": "divine",
+   "price_text": "60 Divine",
+   "listed_at": "2026-12-27T01:18:54Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-27T02:24:37+00:00"
+  },
+  "3ac408c32900f19f5601671c6c1c3499a40bf3b9f9f67189f439cad5698f37da": {
+   "name": "Prism of Belief",
+   "base": "Diamond",
+   "rarity": "Unique",
+   "ilvl": 84,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1VuaXF1ZXMvUHJpc21PZkJlbGllZiIsInciOjEsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/2b712e8d07/PrismOfBelief.png",
+   "price_amount": 60,
+   "price_currency": "divine",
+   "price_text": "60 Divine",
+   "listed_at": "2026-12-27T01:11:15Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-27T02:24:37+00:00"
+  },
+  "b1cafa22a8b61dc2f34f3e4a8fe48fc0cd483b59c6f27e1cd2fd1a75dfece586": {
+   "name": "Honour Noose",
+   "base": "Absent Amulet",
+   "rarity": "Rare",
+   "ilvl": 80,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQW11bGV0cy9CYXNldHlwZXMvQWJzZW50QW11bGV0IiwidyI6MSwiaCI6MSwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/4f9543d85e/AbsentAmulet.png",
+   "price_amount": 170,
+   "price_currency": "divine",
+   "price_text": "170 Divine",
+   "listed_at": "2026-12-27T01:11:15Z",
+   "tab": "Gear Store",
+   "first_seen": "2026-12-27T02:24:37+00:00"
   }
  },
  "sold": [
@@ -1147,9 +1217,9 @@
    "sold_at": "2026-12-19T12:48:13+00:00"
   }
  ],
- "last_check": "2026-12-26T22:49:58+00:00",
+ "last_check": "2026-12-27T02:24:37+00:00",
  "last_error": null,
- "saved_at": "2026-12-26T22:49:58+00:00",
+ "saved_at": "2026-12-27T02:24:37+00:00",
  "currency": {
   "wisdom": {
    "name": "Scroll of Wisdom",
