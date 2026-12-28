@@ -1,9 +1,9 @@
 {
- "full_refresh_at": "2026-12-28T01:15:44+00:00",
+ "full_refresh_at": "2026-12-28T08:45:15+00:00",
  "account": "NOTIINATE#2510",
  "league": "Conquerors of Wraeclast",
  "trade_link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6tWKi5JLCktVrKqVsovKMnMz1OyUkrMq1Sq1VFKy8wpSS0CS5UUJaakxiMJIDETk5PzS_NKQMzMvIJSIEPJzz_E09PPMcRV2cjU0ECpFgQAsx27a2oAAAA",
- "total_on_site": 46,
+ "total_on_site": 44,
  "complete_view": true,
  "listings": {
   "8598390f0043221c04da22a900b6eb10a37fc589d529323bf433bbcf9e8a244c": {
@@ -44,7 +44,7 @@
    "price_amount": 10,
    "price_currency": "divine",
    "price_text": "10 Divine",
-   "listed_at": "2026-12-27T05:12:33Z",
+   "listed_at": "2026-12-28T04:01:45Z",
    "tab": "Gear Store",
    "first_seen": "2026-12-19T23:25:35+00:00"
   },
@@ -58,23 +58,9 @@
    "price_amount": 7,
    "price_currency": "chaos",
    "price_text": "7 Chaos",
-   "listed_at": "2026-12-27T05:12:33Z",
+   "listed_at": "2026-12-28T04:01:45Z",
    "tab": "Gear Store",
    "first_seen": "2026-12-20T14:53:51+00:00"
-  },
-  "42e12b338893ec8c553b97d612b5d9c1fbd3d2f8bb57126f5839971e35317996": {
-   "name": "Havoc Urge",
-   "base": "Luxurious Slippers",
-   "rarity": "Rare",
-   "ilvl": 81,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9CYXNldHlwZXMvQm9vdHNJbnQwNCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e1c49a9d6d/BootsInt04.png",
-   "price_amount": 19,
-   "price_currency": "chaos",
-   "price_text": "19 Chaos",
-   "listed_at": "2026-12-27T05:12:33Z",
-   "tab": "Gear Store",
-   "first_seen": "2026-12-22T20:45:51+00:00"
   },
   "c62d3aa9267f18d1b8ab2478ae1f07f5fa0ae70cef1c296efaa9a7fc287619b1": {
    "name": "Cosmic Anthem",
@@ -88,20 +74,6 @@
    "price_text": "6 Chaos",
    "listed_at": "2026-12-23T01:17:40Z",
    "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-23T01:12:42+00:00"
-  },
-  "a31152e5a94ff525dd9422a092491ddff0acdb48810c8db4e99046005d67c001": {
-   "name": "Miracle Roar",
-   "base": "Aeonic Quarterstaff",
-   "rarity": "Rare",
-   "ilvl": 82,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9XYXJTdGF2ZXMvV2Fyc3RhZmYxMyIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/913656047d/Warstaff13.png",
-   "price_amount": 9,
-   "price_currency": "chaos",
-   "price_text": "9 Chaos",
-   "listed_at": "2026-12-27T05:12:33Z",
-   "tab": "Gear Store",
    "first_seen": "2026-12-23T01:12:42+00:00"
   },
   "c9c8aae454c0eb8b731b9f1ea211157f096028cd18a39d470c25b9c09b5bf321": {
@@ -142,7 +114,7 @@
    "price_amount": 10,
    "price_currency": "chaos",
    "price_text": "10 Chaos",
-   "listed_at": "2026-12-27T05:12:33Z",
+   "listed_at": "2026-12-28T04:01:45Z",
    "tab": "Gear Store",
    "first_seen": "2026-12-23T20:45:00+00:00"
   },
@@ -156,7 +128,7 @@
    "price_amount": 1,
    "price_currency": "divine",
    "price_text": "1 Divine",
-   "listed_at": "2026-12-27T05:14:14Z",
+   "listed_at": "2026-12-28T04:01:45Z",
    "tab": "Gear Store",
    "first_seen": "2026-12-25T07:34:04+00:00"
   },
@@ -184,7 +156,7 @@
    "price_amount": 20,
    "price_currency": "divine",
    "price_text": "20 Divine",
-   "listed_at": "2026-12-28T01:08:21Z",
+   "listed_at": "2026-12-28T04:01:45Z",
    "tab": "Gear Store",
    "first_seen": "2026-12-25T07:34:04+00:00"
   },
@@ -632,11 +604,27 @@
    "price_amount": 70,
    "price_currency": "divine",
    "price_text": "70 Divine",
-   "listed_at": "2026-12-27T18:48:34Z",
+   "listed_at": "2026-12-28T04:01:45Z",
    "tab": "Gear Store",
    "first_seen": "2026-12-27T21:06:11+00:00"
   },
-  "16f20e708a498462cc8cb559d3bd596bbf7de0766469c815b8217b02d1d2e5e6": {
+  "80d1beb3962f37d7e227e8adc6e290824e5b061aaf441724fe79c37a86f70e13": {
+   "name": "Morior Invictus",
+   "base": "Grand Regalia",
+   "rarity": "Unique",
+   "ilvl": 84,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL01vcmlvckludmljdHVzX00iLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6674aa4ff6/MoriorInvictus_M.png",
+   "price_amount": 65,
+   "price_currency": "divine",
+   "price_text": "65 Divine",
+   "listed_at": "2026-12-28T04:51:42Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-28T08:45:15+00:00"
+  }
+ },
+ "sold": [
+  {
    "name": "Morior Invictus",
    "base": "Grand Regalia",
    "rarity": "Unique",
@@ -648,10 +636,39 @@
    "price_text": "2 Divine",
    "listed_at": "2026-12-28T00:58:32Z",
    "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-28T01:15:44+00:00"
-  }
- },
- "sold": [
+   "first_seen": "2026-12-28T01:15:44+00:00",
+   "sold_at": "2026-12-28T08:45:15+00:00"
+  },
+  {
+   "name": "Miracle Roar",
+   "base": "Aeonic Quarterstaff",
+   "rarity": "Rare",
+   "ilvl": 82,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9XYXJTdGF2ZXMvV2Fyc3RhZmYxMyIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/913656047d/Warstaff13.png",
+   "price_amount": 9,
+   "price_currency": "chaos",
+   "price_text": "9 Chaos",
+   "listed_at": "2026-12-27T05:12:33Z",
+   "tab": "Gear Store",
+   "first_seen": "2026-12-23T01:12:42+00:00",
+   "sold_at": "2026-12-28T08:45:15+00:00"
+  },
+  {
+   "name": "Havoc Urge",
+   "base": "Luxurious Slippers",
+   "rarity": "Rare",
+   "ilvl": 81,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb290cy9CYXNldHlwZXMvQm9vdHNJbnQwNCIsInciOjIsImgiOjIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e1c49a9d6d/BootsInt04.png",
+   "price_amount": 19,
+   "price_currency": "chaos",
+   "price_text": "19 Chaos",
+   "listed_at": "2026-12-27T05:12:33Z",
+   "tab": "Gear Store",
+   "first_seen": "2026-12-22T20:45:51+00:00",
+   "sold_at": "2026-12-28T08:45:15+00:00"
+  },
   {
    "name": "Brood Slicer",
    "base": "Greatsword",
@@ -1763,9 +1780,9 @@
    "sold_at": "2026-12-19T12:48:13+00:00"
   }
  ],
- "last_check": "2026-12-28T01:15:45+00:00",
+ "last_check": "2026-12-28T08:45:16+00:00",
  "last_error": null,
- "saved_at": "2026-12-28T01:15:45+00:00",
+ "saved_at": "2026-12-28T08:45:16+00:00",
  "currency": {
   "wisdom": {
    "name": "Scroll of Wisdom",
@@ -4398,6 +4415,6 @@
  },
  "currency_at": "2026-12-27T16:30:38+00:00",
  "last_error_at": "2026-12-20T08:40:28+00:00",
- "league_at": "2026-12-28T01:15:34+00:00",
+ "league_at": "2026-12-28T08:45:05+00:00",
  "paused_until": null
 }
