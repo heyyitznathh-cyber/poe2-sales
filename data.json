@@ -1,9 +1,9 @@
 {
- "full_refresh_at": "2026-12-29T10:05:19+00:00",
+ "full_refresh_at": "2026-12-29T18:06:28+00:00",
  "account": "NOTIINATE#2510",
  "league": "Conquerors of Wraeclast",
  "trade_link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6tWKi5JLCktVrKqVsovKMnMz1OyUkrMq1Sq1VFKy8wpSS0CS5UUJaakxiMJIDETk5PzS_NKQMzMvIJSIEPJzz_E09PPMcRV2cjU0ECpFgQAsx27a2oAAAA",
- "total_on_site": 43,
+ "total_on_site": 40,
  "complete_view": true,
  "listings": {
   "8598390f0043221c04da22a900b6eb10a37fc589d529323bf433bbcf9e8a244c": {
@@ -454,20 +454,6 @@
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-27T16:30:48+00:00"
   },
-  "145c9251a9fea5d7a054921bec682c4ab2d2c0996e1fd1f8b64ef82fb3ed4468": {
-   "name": "Eagle Joy",
-   "base": "Sapphire",
-   "rarity": "Rare",
-   "ilvl": 79,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1NhcHBoaXJlSmV3ZWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/976a8c1642/SapphireJewel.png",
-   "price_amount": 11,
-   "price_currency": "exalted",
-   "price_text": "11 Exalted",
-   "listed_at": "2026-12-27T15:46:32Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-27T16:30:48+00:00"
-  },
   "c51cee9882cb2ae701e11e04759849be01779b6538b5ccdc0ec2cc5157e8c203": {
    "name": "Maelström Shine",
    "base": "Sapphire",
@@ -524,34 +510,6 @@
    "tab": "Gear Store",
    "first_seen": "2026-12-27T21:06:11+00:00"
   },
-  "80d1beb3962f37d7e227e8adc6e290824e5b061aaf441724fe79c37a86f70e13": {
-   "name": "Morior Invictus",
-   "base": "Grand Regalia",
-   "rarity": "Unique",
-   "ilvl": 84,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL01vcmlvckludmljdHVzX00iLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6674aa4ff6/MoriorInvictus_M.png",
-   "price_amount": 20,
-   "price_currency": "divine",
-   "price_text": "20 Divine",
-   "listed_at": "2026-12-28T15:02:33Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-28T08:45:15+00:00"
-  },
-  "0ffa0b1081c2859a989f09224756f5732f90797e2496b248155de1117406b5b2": {
-   "name": "Gale Eye",
-   "base": "Sapphire",
-   "rarity": "Rare",
-   "ilvl": 83,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1NhcHBoaXJlSmV3ZWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/976a8c1642/SapphireJewel.png",
-   "price_amount": 2,
-   "price_currency": "divine",
-   "price_text": "2 Divine",
-   "listed_at": "2026-12-28T19:32:00Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-28T19:29:26+00:00"
-  },
   "eb2ad1665f538137b6d782071752513139ad376c72bc09fe73cd5c8ed59304a8": {
    "name": "Bones of Ullr",
    "base": "Lattice Sandals",
@@ -566,20 +524,6 @@
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-28T19:29:26+00:00"
   },
-  "3682abe693dc4c6e85a099bbac0c4eaaceba1ca579f4f41c863871ffaeaaeaf0": {
-   "name": "Honour Breaker",
-   "base": "Rattling Sceptre",
-   "rarity": "Rare",
-   "ilvl": 81,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9CYXNldHlwZXMvU2NlcHRyZTAxIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2dc4b05095/Sceptre01.png",
-   "price_amount": 75,
-   "price_currency": "divine",
-   "price_text": "75 Divine",
-   "listed_at": "2026-12-28T23:09:34Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-28T19:29:26+00:00"
-  },
   "735581a2d30faccc22f005d1bd0861fb0fab2d6c3cfdd5bed8f1f00c04bf5daa": {
    "name": "Entropy Pelt",
    "base": "Vile Robe",
@@ -587,10 +531,10 @@
    "ilvl": 80,
    "stack": null,
    "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9CYXNldHlwZXMvQm9keUludDAzIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/72f888e8c2/BodyInt03.png",
-   "price_amount": 325,
+   "price_amount": 300,
    "price_currency": "divine",
-   "price_text": "325 Divine",
-   "listed_at": "2026-12-28T23:09:34Z",
+   "price_text": "300 Divine",
+   "listed_at": "2026-12-29T15:14:42Z",
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-28T19:29:26+00:00"
   },
@@ -607,9 +551,83 @@
    "listed_at": "2026-12-29T01:21:26Z",
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-29T02:35:34+00:00"
+  },
+  "6ecbc0aded330382a9a0540809817bab1622d549bded4fb2cbed707adefc1945": {
+   "name": "Tempest Blast",
+   "base": "Warmonger Bow",
+   "rarity": "Rare",
+   "ilvl": 83,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9Ud29IYW5kV2VhcG9ucy9Cb3dzL0Jhc2V0eXBlcy9Cb3cwOCIsInciOjIsImgiOjQsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/90f84002ea/Bow08.png",
+   "price_amount": 187,
+   "price_currency": "divine",
+   "price_text": "187 Divine",
+   "listed_at": "2026-12-29T13:22:22Z",
+   "tab": "Gear Store",
+   "first_seen": "2026-12-29T18:06:28+00:00"
   }
  },
  "sold": [
+  {
+   "name": "Honour Breaker",
+   "base": "Rattling Sceptre",
+   "rarity": "Rare",
+   "ilvl": 81,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvV2VhcG9ucy9PbmVIYW5kV2VhcG9ucy9TY2VwdGVycy9CYXNldHlwZXMvU2NlcHRyZTAxIiwidyI6MiwiaCI6Mywic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2dc4b05095/Sceptre01.png",
+   "price_amount": 75,
+   "price_currency": "divine",
+   "price_text": "75 Divine",
+   "listed_at": "2026-12-28T23:09:34Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-28T19:29:26+00:00",
+   "sold_at": "2026-12-29T18:06:28+00:00"
+  },
+  {
+   "name": "Gale Eye",
+   "base": "Sapphire",
+   "rarity": "Rare",
+   "ilvl": 83,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1NhcHBoaXJlSmV3ZWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/976a8c1642/SapphireJewel.png",
+   "price_amount": 2,
+   "price_currency": "divine",
+   "price_text": "2 Divine",
+   "listed_at": "2026-12-28T19:32:00Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-28T19:29:26+00:00",
+   "sold_at": "2026-12-29T18:06:28+00:00"
+  },
+  {
+   "name": "Morior Invictus",
+   "base": "Grand Regalia",
+   "rarity": "Unique",
+   "ilvl": 84,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQXJtb3Vycy9Cb2R5QXJtb3Vycy9VbmlxdWVzL01vcmlvckludmljdHVzX00iLCJ3IjoyLCJoIjozLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6674aa4ff6/MoriorInvictus_M.png",
+   "price_amount": 20,
+   "price_currency": "divine",
+   "price_text": "20 Divine",
+   "listed_at": "2026-12-28T15:02:33Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-28T08:45:15+00:00",
+   "sold_at": "2026-12-29T18:06:28+00:00"
+  },
+  {
+   "name": "Eagle Joy",
+   "base": "Sapphire",
+   "rarity": "Rare",
+   "ilvl": 79,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1NhcHBoaXJlSmV3ZWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/976a8c1642/SapphireJewel.png",
+   "price_amount": 11,
+   "price_currency": "exalted",
+   "price_text": "11 Exalted",
+   "listed_at": "2026-12-27T15:46:32Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-27T16:30:48+00:00",
+   "sold_at": "2026-12-29T18:06:28+00:00"
+  },
   {
    "name": "Demon Clasp",
    "base": "Long Belt",
@@ -1931,9 +1949,9 @@
    "sold_at": "2026-12-19T12:48:13+00:00"
   }
  ],
- "last_check": "2026-12-29T10:05:20+00:00",
+ "last_check": "2026-12-29T18:06:31+00:00",
  "last_error": null,
- "saved_at": "2026-12-29T10:05:20+00:00",
+ "saved_at": "2026-12-29T18:06:31+00:00",
  "currency": {
   "wisdom": {
    "name": "Scroll of Wisdom",
@@ -4566,6 +4584,6 @@
  },
  "currency_at": "2026-12-28T19:29:16+00:00",
  "last_error_at": "2026-12-20T08:40:28+00:00",
- "league_at": "2026-12-29T10:05:09+00:00",
+ "league_at": "2026-12-29T18:06:19+00:00",
  "paused_until": null
 }
