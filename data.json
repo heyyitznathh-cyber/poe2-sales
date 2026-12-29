@@ -1,9 +1,9 @@
 {
- "full_refresh_at": "2026-12-29T02:35:34+00:00",
+ "full_refresh_at": "2026-12-29T10:05:19+00:00",
  "account": "NOTIINATE#2510",
  "league": "Conquerors of Wraeclast",
  "trade_link": "https://www.pathofexile.com/trade2/search/poe2/Conquerors%20of%20Wraeclast/H4sIAAAAAAAAA6tWKi5JLCktVrKqVsovKMnMz1OyUkrMq1Sq1VFKy8wpSS0CS5UUJaakxiMJIDETk5PzS_NKQMzMvIJSIEPJzz_E09PPMcRV2cjU0ECpFgQAsx27a2oAAAA",
- "total_on_site": 45,
+ "total_on_site": 43,
  "complete_view": true,
  "listings": {
   "8598390f0043221c04da22a900b6eb10a37fc589d529323bf433bbcf9e8a244c": {
@@ -454,20 +454,6 @@
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-27T16:30:48+00:00"
   },
-  "ee11be220b3a1ae2d3c09faacf69617b4d8fe7e99ef24a69d8118eb7bda93676": {
-   "name": "Maelström Glimmer",
-   "base": "Sapphire",
-   "rarity": "Rare",
-   "ilvl": 81,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1NhcHBoaXJlSmV3ZWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/976a8c1642/SapphireJewel.png",
-   "price_amount": 10,
-   "price_currency": "exalted",
-   "price_text": "10 Exalted",
-   "listed_at": "2026-12-27T15:46:32Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-27T16:30:48+00:00"
-  },
   "145c9251a9fea5d7a054921bec682c4ab2d2c0996e1fd1f8b64ef82fb3ed4468": {
    "name": "Eagle Joy",
    "base": "Sapphire",
@@ -608,20 +594,6 @@
    "tab": "Jewels Rings & Tablets",
    "first_seen": "2026-12-28T19:29:26+00:00"
   },
-  "315b5104cce68e07b16378328a0d9508dfc9769f91a5606359fb12b9137f0f8a": {
-   "name": "Demon Clasp",
-   "base": "Long Belt",
-   "rarity": "Rare",
-   "ilvl": 80,
-   "stack": null,
-   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvQmFzZXR5cGVzL0JlbHQwNCIsInciOjIsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/4a30ba13fb/Belt04.png",
-   "price_amount": 395,
-   "price_currency": "divine",
-   "price_text": "395 Divine",
-   "listed_at": "2026-12-28T23:09:34Z",
-   "tab": "Jewels Rings & Tablets",
-   "first_seen": "2026-12-28T19:29:26+00:00"
-  },
   "c058c9443a34a6a0f99eafa5006be8e6d2858746cd830ffe99ecc23f1afc1dc5": {
    "name": "Leopold's Applause",
    "base": "Embroidered Gloves",
@@ -638,6 +610,36 @@
   }
  },
  "sold": [
+  {
+   "name": "Demon Clasp",
+   "base": "Long Belt",
+   "rarity": "Rare",
+   "ilvl": 80,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQmVsdHMvQmFzZXR5cGVzL0JlbHQwNCIsInciOjIsImgiOjEsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/4a30ba13fb/Belt04.png",
+   "price_amount": 395,
+   "price_currency": "divine",
+   "price_text": "395 Divine",
+   "listed_at": "2026-12-28T23:09:34Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-28T19:29:26+00:00",
+   "sold_at": "2026-12-29T10:05:19+00:00"
+  },
+  {
+   "name": "Maelström Glimmer",
+   "base": "Sapphire",
+   "rarity": "Rare",
+   "ilvl": 81,
+   "stack": null,
+   "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvSmV3ZWxzL1NhcHBoaXJlSmV3ZWwiLCJ3IjoxLCJoIjoxLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/976a8c1642/SapphireJewel.png",
+   "price_amount": 10,
+   "price_currency": "exalted",
+   "price_text": "10 Exalted",
+   "listed_at": "2026-12-27T15:46:32Z",
+   "tab": "Jewels Rings & Tablets",
+   "first_seen": "2026-12-27T16:30:48+00:00",
+   "sold_at": "2026-12-29T10:05:19+00:00"
+  },
   {
    "name": "Pale Sovereign's Demand",
    "base": "Diamond",
@@ -1929,9 +1931,9 @@
    "sold_at": "2026-12-19T12:48:13+00:00"
   }
  ],
- "last_check": "2026-12-29T02:35:38+00:00",
+ "last_check": "2026-12-29T10:05:20+00:00",
  "last_error": null,
- "saved_at": "2026-12-29T02:35:38+00:00",
+ "saved_at": "2026-12-29T10:05:20+00:00",
  "currency": {
   "wisdom": {
    "name": "Scroll of Wisdom",
@@ -4564,6 +4566,6 @@
  },
  "currency_at": "2026-12-28T19:29:16+00:00",
  "last_error_at": "2026-12-20T08:40:28+00:00",
- "league_at": "2026-12-29T02:35:24+00:00",
+ "league_at": "2026-12-29T10:05:09+00:00",
  "paused_until": null
 }
