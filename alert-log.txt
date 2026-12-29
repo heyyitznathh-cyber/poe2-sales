@@ -1,8 +1,4 @@
 
-2026-12-29T02:35:35+00:00 OK 200 | Sold: Spirit Glance - 12 Divine | {"id":"5z9lIHGWLUbC","time":1798511735,"expires":1798554935,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Spirit Glance - 12 Divine","message":"Spirit Glance (Kamasan Tiara)\nPrice: 12 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
-
-2026-12-29T02:35:36+00:00 OK 200 | Sold: Empyrean Pendant - 13 Divine | {"id":"zEpETSboHgbC","time":1798511736,"expires":1798554936,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Empyrean Pendant - 13 Divine","message":"Empyrean Pendant (Lunar Amulet)\nPrice: 13 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
-
 2026-12-29T02:35:36+00:00 OK 200 | Sold: Loath Paw - 15 Divine | {"id":"kGwg52sIK5U5","time":1798511736,"expires":1798554936,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Loath Paw - 15 Divine","message":"Loath Paw (Sirenscale Gloves)\nPrice: 15 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
 
 2026-12-29T02:35:37+00:00 OK 200 | Sold: Pale Sovereign's Demand - 33 Divine | {"id":"5j4YFTCaHjQ5","time":1798511737,"expires":1798554937,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Pale Sovereign's Demand - 33 Divine","message":"Pale Sovereign's Demand (Diamond)\nPrice: 33 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
@@ -18,4 +14,8 @@
 2026-12-29T18:06:30+00:00 OK 200 | Sold: Gale Eye - 2 Divine | {"id":"8mojVuaWH1ZD","time":1798567590,"expires":1798610790,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Gale Eye - 2 Divine","message":"Gale Eye (Sapphire)\nPrice: 2 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
 
 2026-12-29T18:06:30+00:00 OK 200 | Sold: Honour Breaker - 75 Divine | {"id":"LU4pSbJBKSZF","time":1798567590,"expires":1798610790,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Honour Breaker - 75 Divine","message":"Honour Breaker (Rattling Sceptre)\nPrice: 75 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
+
+2026-12-29T23:43:41+00:00 OK 200 | Sold: Entropy Pelt - 300 Divine | {"id":"WHrlHc1Da0YU","time":1798587821,"expires":1798631021,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Entropy Pelt - 300 Divine","message":"Entropy Pelt (Vile Robe)\nPrice: 300 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
+
+2026-12-29T23:43:42+00:00 OK 200 | Sold: Tempest Blast - 187 Divine | {"id":"8kpomRhpnszK","time":1798587822,"expires":1798631022,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Tempest Blast - 187 Divine","message":"Tempest Blast (Warmonger Bow)\nPrice: 187 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
 
