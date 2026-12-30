@@ -1,10 +1,4 @@
 
-2026-12-29T02:35:36+00:00 OK 200 | Sold: Loath Paw - 15 Divine | {"id":"kGwg52sIK5U5","time":1798511736,"expires":1798554936,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Loath Paw - 15 Divine","message":"Loath Paw (Sirenscale Gloves)\nPrice: 15 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
-
-2026-12-29T02:35:37+00:00 OK 200 | Sold: Pale Sovereign's Demand - 33 Divine | {"id":"5j4YFTCaHjQ5","time":1798511737,"expires":1798554937,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Pale Sovereign's Demand - 33 Divine","message":"Pale Sovereign's Demand (Diamond)\nPrice: 33 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
-
-2026-12-29T10:05:19+00:00 OK 200 | Sold: Maelström Glimmer - 10 Exalted | {"id":"ZCUQvcQ5blkk","time":1798538719,"expires":1798581919,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Maelström Glimmer - 10 Exalted","message":"Maelström Glimmer (Sapphire)\nPrice: 10 Exalted\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
-
 2026-12-29T10:05:20+00:00 OK 200 | Sold: Demon Clasp - 395 Divine | {"id":"dSV92GGkGmQK","time":1798538720,"expires":1798581920,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Demon Clasp - 395 Divine","message":"Demon Clasp (Long Belt)\nPrice: 395 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
 
 2026-12-29T18:06:28+00:00 OK 200 | Sold: Eagle Joy - 11 Exalted | {"id":"Qf4Hz2Riwozb","time":1798567588,"expires":1798610788,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Eagle Joy - 11 Exalted","message":"Eagle Joy (Sapphire)\nPrice: 11 Exalted\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
@@ -18,4 +12,10 @@
 2026-12-29T23:43:41+00:00 OK 200 | Sold: Entropy Pelt - 300 Divine | {"id":"WHrlHc1Da0YU","time":1798587821,"expires":1798631021,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Entropy Pelt - 300 Divine","message":"Entropy Pelt (Vile Robe)\nPrice: 300 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
 
 2026-12-29T23:43:42+00:00 OK 200 | Sold: Tempest Blast - 187 Divine | {"id":"8kpomRhpnszK","time":1798587822,"expires":1798631022,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Tempest Blast - 187 Divine","message":"Tempest Blast (Warmonger Bow)\nPrice: 187 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
+
+2026-12-30T03:48:54+00:00 OK 200 | Sold: Pandemonium Bite - 1 Divine | {"id":"CbKtHlBFvdtW","time":1798602534,"expires":1798645734,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Pandemonium Bite - 1 Divine","message":"Pandemonium Bite (Greatsword)\nPrice: 1 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
+
+2026-12-30T03:48:54+00:00 OK 200 | Sold: Rage Pelt - 5 Chaos | {"id":"gUKuLIGXiexH","time":1798602534,"expires":1798645734,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Rage Pelt - 5 Chaos","message":"Rage Pelt (Overclad Armour)\nPrice: 5 Chaos\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
+
+2026-12-30T03:48:55+00:00 OK 200 | Sold: Sol Needle - 20 Divine | {"id":"vC2blrMH8y1i","time":1798602535,"expires":1798645735,"event":"message","topic":"notiinate-poe2-b4b1afa2","title":"Sold: Sol Needle - 20 Divine","message":"Sol Needle (Holy Longsword)\nPrice: 20 Divine\nCollect your currency from Ange!","priority":4,"tags":["moneybag"],"click":"https://heyyitznathh-cyber.github.io/poe2-sales/"}
 
